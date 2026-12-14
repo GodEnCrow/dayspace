@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block title %}Личный кабинет | DaySpace{% endblock %}
 
@@ -9,19 +10,169 @@
     {{ user.first_name|default:user.username }}!
 </h2>
 
-<p>Вы успешно вошли в личный кабинет.</p>
-
 {% if user.profile %}
-    <p>Дата рождения: {{ user.profile.birth_date }}</p>
     <p>Возраст: {{ user.profile.age }}</p>
 {% endif %}
 
+<section class="dashboard-grid">
+
+    <section class="tile">
+        <h2>Календарь</h2>
+
+        <div class="calendar-navigation">
+            {% if can_go_back %}
+                <a href="?date={{ previous_month|date:'Y-m-d' }}">
+                    ←
+                </a>
+            {% endif %}
+
+            <strong>{{ selected_date|date:"F Y" }}</strong>
+
+            {% if can_go_forward %}
+                <a href="?date={{ next_month|date:'Y-m-d' }}">
+                    →
+                </a>
+            {% endif %}
+        </div>
+
+        <table class="calendar">
+            <thead>
+                <tr>
+                    <th>Пн</th>
+                    <th>Вт</th>
+                    <th>Ср</th>
+                    <th>Чт</th>
+                    <th>Пт</th>
+                    <th>Сб</th>
+                    <th>Вс</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for week in weeks %}
+                    <tr>
+                        {% for day in week %}
+                            <td class="
+                                {% if day.selected %}selected{% endif %}
+                                {% if day.is_today %}today{% endif %}
+                            ">
+                                {% if day.in_month %}
+                                    <a href="?date={{ day.date|date:'Y-m-d' }}"
+                                       {% if day.selected %}aria-current="date"{% endif %}>
+                                        {{ day.date.day }}
+
+                                        {% if day.count %}
+                                            <small>
+                                                ✓ {{ day.count }}
+                                            </small>
+                                        {% endif %}
+                                    </a>
+                                {% endif %}
+                            </td>
+                        {% endfor %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <a href="?date={{ today|date:'Y-m-d' }}">
+            Сегодня
+        </a>
+    </section>
+
+    <section class="tile" id="habits-section"
+             data-date="{{ selected_date|date:'Y-m-d' }}">
+
+        <h2>Мои привычки</h2>
+
+        <p>{{ selected_date|date:"d E Y" }}</p>
+
+        <p>
+            Выполнено {{ completed_count }} из {{ total }}
+        </p>
+
+        <progress value="{{ progress }}" max="100"></progress>
+        <strong>{{ progress }}%</strong>
+
+        {% if is_future %}
+            <p>Отметки выполнения в будущем недоступны.</p>
+        {% endif %}
+
+        <ul class="habits-list">
+            {% for habit in habits %}
+                <li class="habit-row"
+                    data-url="{% url 'habit-detail' habit.id %}">
+
+                    <label>
+                        <input type="checkbox"
+                               class="habit-checkbox"
+                               data-url="{% url 'habit-completion' habit.id %}"
+                               {% if habit.completed %}checked{% endif %}
+                               {% if is_future %}disabled{% endif %}>
+
+                        <span class="habit-name">
+                            {{ habit.name }}
+                        </span>
+                    </label>
+
+                    <button type="button" class="edit-habit">
+                        Изменить
+                    </button>
+
+                    <button type="button" class="delete-habit">
+                        Удалить
+                    </button>
+                </li>
+
+            {% empty %}
+                <li>У вас пока нет привычек.</li>
+            {% endfor %}
+        </ul>
+
+        <form id="habit-form"
+              data-url="{% url 'habit-list' %}">
+
+            {% csrf_token %}
+
+            <input type="text"
+                   id="habit-name"
+                   placeholder="Название привычки"
+                   aria-label="Название привычки"
+                   maxlength="150"
+                   required>
+
+            <button type="submit">Добавить</button>
+        </form>
+
+        <p id="habit-error" role="alert"></p>
+    </section>
+
+    <section class="tile">
+        <h2>История выполнения</h2>
+        <p>{{ selected_date|date:"d E Y" }}</p>
+
+        <ul>
+            {% for completion in completions %}
+                <li>
+                    ✓ {{ completion.habit.name }}
+
+                    {% if not completion.habit.is_active %}
+                        (в архиве)
+                    {% endif %}
+                </li>
+            {% empty %}
+                <li>Нет выполненных привычек за этот день.</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+</section>
+
 <form method="post" action="{% url 'logout' %}">
     {% csrf_token %}
-
-    <button type="submit">
-        Выйти
-    </button>
+    <button type="submit">Выйти</button>
 </form>
+
+<script src="{% static 'js/habits.js' %}" defer></script>
 
 {% endblock %}

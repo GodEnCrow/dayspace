@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Вход | DaySpace{% endblock %}
+
+{% block content %}
+
+<h2>Вход в аккаунт</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <input type="hidden" name="next" value="{{ next }}">
+
+    <button type="submit">
+        Войти
+    </button>
+</form>
+
+<p>
+    Нет аккаунта?
+    <a href="{% url 'register' %}">
+        Зарегистрироваться
+    </a>
+</p>
+
+{% endblock %}

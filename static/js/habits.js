@@ -111,25 +111,31 @@ document.querySelectorAll(".habit-checkbox").forEach(
 // Редактирование привычки
 document.querySelectorAll(".edit-habit").forEach(
     (button) => {
+
         button.addEventListener("click", async () => {
+
             const row = button.closest(".habit-row");
 
             const oldName = row.querySelector(
                 ".habit-name"
             ).textContent.trim();
 
-            const newName = prompt(
-                "Введите новое название привычки:",
-                oldName
-            );
+            const newName = await window.showActionDialog({
+                heading: "Изменить привычку",
+                text: "Введите новое название привычки.",
+                value: oldName,
+                buttonText: "Сохранить"
+            });
 
             if (newName === null) {
                 return;
             }
 
-            if (!newName.trim()) {
+            if (!newName) {
+
                 errorBox.textContent =
                     "Название не может быть пустым.";
+
                 return;
             }
 
@@ -137,9 +143,11 @@ document.querySelectorAll(".edit-habit").forEach(
                 button,
                 row.dataset.url,
                 "PATCH",
-                { name: newName.trim() }
+                { name: newName }
             );
+
         });
+
     }
 );
 
@@ -147,14 +155,23 @@ document.querySelectorAll(".edit-habit").forEach(
 // Архивирование привычки
 document.querySelectorAll(".delete-habit").forEach(
     (button) => {
+
         button.addEventListener("click", async () => {
+
             const row = button.closest(".habit-row");
 
-            const confirmed = confirm(
-                "Удалить привычку? История выполнения сохранится."
-            );
+            const name = row.querySelector(
+                ".habit-name"
+            ).textContent.trim();
 
-            if (!confirmed) {
+            const confirmed = await window.showActionDialog({
+                heading: "Удалить привычку?",
+                text: `«${name}» будет перемещена в архив. История выполнения сохранится.`,
+                buttonText: "Удалить",
+                danger: true
+            });
+
+            if (confirmed !== true) {
                 return;
             }
 
@@ -163,6 +180,8 @@ document.querySelectorAll(".delete-habit").forEach(
                 row.dataset.url,
                 "DELETE"
             );
+
         });
+
     }
 );

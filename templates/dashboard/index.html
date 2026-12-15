@@ -5,23 +5,78 @@
 
 {% block content %}
 
-<h2>
-    Добро пожаловать,
-    {{ user.first_name|default:user.username }}!
-</h2>
+<section class="dashboard-welcome">
 
-{% if user.profile %}
-    <p>
-        Возраст: {{ user.profile.age }}
-        · {{ user.profile.zodiac_sign }}
-    </p>
-{% else %}
-    <p>
-        <a href="{% url 'profile' %}">
-            Заполнить профиль
-        </a>
-    </p>
-{% endif %}
+    <div>
+
+        <p class="welcome-date">
+            {{ today|date:"l, d E Y" }}
+        </p>
+
+        <h1>
+            Добро пожаловать,
+            {{ user.first_name|default:user.username }}!
+        </h1>
+
+        <p class="muted">
+            Планируйте день, развивайтесь
+            и оставайтесь в курсе событий.
+        </p>
+
+        <div class="quick-navigation">
+
+            <a href="#habits-section">
+                Мои привычки
+            </a>
+
+            <a href="#entertainment">
+                Развлечения
+            </a>
+
+            <a href="#news">
+                Новости
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="welcome-profile">
+
+        <span class="avatar" aria-hidden="true">
+            {{ user.first_name|default:user.username|first|upper }}
+        </span>
+
+        <div>
+
+            <strong>
+                {{ user.first_name|default:user.username }}
+            </strong>
+
+            {% if user.profile %}
+
+                <p class="muted">
+                    Возраст: {{ user.profile.age }}
+                    · {{ user.profile.zodiac_sign }}
+                </p>
+
+            {% else %}
+
+                <p class="muted">
+                    Профиль не заполнен
+                </p>
+
+            {% endif %}
+
+            <a href="{% url 'profile' %}">
+                Настройки профиля
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
 <section class="dashboard-grid">
 
@@ -124,12 +179,50 @@
                         </span>
                     </label>
 
-                    <button type="button" class="edit-habit">
-                        Изменить
+                    <button type="button"
+                            class="edit-habit icon-button"
+                            title="Изменить привычку"
+                            aria-label="Изменить привычку">
+
+                        <svg viewBox="0 0 24 24"
+                             width="17"
+                             height="17"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M12 20h9"/>
+                            <path d="M16 4l4 4
+                                     -12 12-5 1 1-5z"/>
+
+                        </svg>
+
                     </button>
 
-                    <button type="button" class="delete-habit">
-                        Удалить
+                    <button type="button"
+                            class="delete-habit icon-button"
+                            title="Удалить привычку"
+                            aria-label="Удалить привычку">
+
+                        <svg viewBox="0 0 24 24"
+                             width="17"
+                             height="17"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.8"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M3 6h18 M9 6V3h6v3
+                                     M5 6l1 15h12l1-15
+                                     M10 10v7 M14 10v7"/>
+
+                        </svg>
+
                     </button>
                 </li>
 
@@ -156,9 +249,17 @@
         <p id="habit-error" role="alert"></p>
     </section>
 
-    <section class="tile">
+    <section class="tile history-tile">
+
         <h2>История выполнения</h2>
+
         <p>{{ selected_date|date:"d E Y" }}</p>
+
+        <p class="muted history-note">
+            История включает выполненные и архивные привычки.
+            Процент выполнения рассчитывается только
+            по активным привычкам.
+        </p>
 
         <ul>
             {% for completion in completions %}
@@ -173,6 +274,7 @@
                 <li>Нет выполненных привычек за этот день.</li>
             {% endfor %}
         </ul>
+
     </section>
 
 </section>

@@ -4,21 +4,61 @@
 
 {% block content %}
 
-<h2>Создание аккаунта</h2>
+<section class="auth-card register-card">
 
-<form method="post">
-    {% csrf_token %}
+    <span class="auth-symbol" aria-hidden="true">
+        ✳
+    </span>
 
-    {{ form.as_p }}
+    <h1>Создайте аккаунт</h1>
 
-    <button type="submit">
-        Зарегистрироваться
-    </button>
-</form>
+    <p class="auth-description">
+        Планируйте день, развивайте привычки
+        и получайте интересные новости.
+    </p>
 
-<p>
-    Уже есть аккаунт?
-    <a href="{% url 'login' %}">Войти</a>
-</p>
+    <form method="post" class="auth-form">
+
+        {% csrf_token %}
+
+        {{ form.non_field_errors }}
+
+        {% for field in form %}
+
+            <div class="form-field">
+
+                {{ field.label_tag }}
+                {{ field }}
+                {{ field.errors }}
+
+                {% if field.help_text %}
+                    <div class="field-help"
+                         id="{{ field.auto_id }}_helptext">
+                        {{ field.help_text }}
+                    </div>
+                {% endif %}
+
+            </div>
+
+        {% endfor %}
+
+        <button type="submit"
+                class="primary-button full-width">
+            Зарегистрироваться
+        </button>
+
+    </form>
+
+    <div class="auth-bottom">
+
+        Уже есть аккаунт?
+
+        <a href="{% url 'login' %}">
+            Войти
+        </a>
+
+    </div>
+
+</section>
 
 {% endblock %}

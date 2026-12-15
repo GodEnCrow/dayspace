@@ -4,25 +4,58 @@
 
 {% block content %}
 
-<h2>Вход в аккаунт</h2>
+<section class="auth-card">
 
-<form method="post">
-    {% csrf_token %}
+    <span class="auth-symbol" aria-hidden="true">
+        ✳
+    </span>
 
-    {{ form.as_p }}
+    <h1>С возвращением!</h1>
 
-    <input type="hidden" name="next" value="{{ next }}">
+    <p class="auth-description">
+        Войдите в своё личное пространство,
+        чтобы продолжить.
+    </p>
 
-    <button type="submit">
-        Войти
-    </button>
-</form>
+    <form method="post" class="auth-form">
 
-<p>
-    Нет аккаунта?
-    <a href="{% url 'register' %}">
-        Зарегистрироваться
-    </a>
-</p>
+        {% csrf_token %}
+
+        {{ form.non_field_errors }}
+
+        {% for field in form %}
+
+            <div class="form-field">
+
+                {{ field.label_tag }}
+                {{ field }}
+                {{ field.errors }}
+
+            </div>
+
+        {% endfor %}
+
+        <input type="hidden"
+               name="next"
+               value="{{ next }}">
+
+        <button type="submit"
+                class="primary-button full-width">
+            Войти
+        </button>
+
+    </form>
+
+    <div class="auth-bottom">
+
+        Нет аккаунта?
+
+        <a href="{% url 'register' %}">
+            Зарегистрироваться
+        </a>
+
+    </div>
+
+</section>
 
 {% endblock %}

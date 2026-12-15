@@ -1,66 +1,178 @@
-<!DOCTYPE html>
-
 {% load static %}
-
+<!DOCTYPE html>
 <html lang="ru">
+
 <head>
-    <link rel="stylesheet" href="{% static 'css/main.css' %}">
     <meta charset="UTF-8">
 
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>{% block title %}DaySpace{% endblock %}</title>
+    <meta name="theme-color" content="#315b49">
+
+    <title>
+        {% block title %}DaySpace{% endblock %}
+    </title>
+
+    <link rel="stylesheet"
+          href="{% static 'css/main.css' %}">
+
+    <link rel="stylesheet"
+          href="{% static 'css/polish.css' %}">
+
+    <script src="{% static 'js/ui.js' %}" defer></script>
 </head>
+
 <body>
 
-    <header>
+    <a href="#main-content" class="skip-link">
+        Перейти к содержимому
+    </a>
+
+    <header class="site-header">
+
         <div class="header-inner">
 
-            <h1>
-                <a href="{% url 'dashboard' %}">
-                    DaySpace
-                </a>
-            </h1>
+            <a href="{% url 'dashboard' %}"
+               class="brand">
+
+                <span class="brand-icon">
+                    <svg viewBox="0 0 24 24"
+                         width="24"
+                         height="24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         aria-hidden="true">
+
+                        <circle cx="12" cy="12" r="4"/>
+
+                        <path d="M12 2v2 M12 20v2
+                                 M2 12h2 M20 12h2
+                                 M5 5l1.5 1.5
+                                 M17.5 17.5L19 19
+                                 M19 5l-1.5 1.5
+                                 M6.5 17.5L5 19"/>
+
+                    </svg>
+                </span>
+
+                <span class="brand-text">
+                    <strong>DaySpace</strong>
+                    <small>Личное пространство</small>
+                </span>
+
+            </a>
 
             {% if user.is_authenticated %}
 
-                <nav>
-                    <a href="{% url 'dashboard' %}">
+                <nav class="site-nav"
+                     aria-label="Основная навигация">
+
+                    <a href="{% url 'dashboard' %}"
+                       class="nav-link {% if request.resolver_match.url_name == 'dashboard' %}active{% endif %}">
                         Главная
                     </a>
 
-                    <a href="{% url 'profile' %}">
+                    <a href="{% url 'profile' %}"
+                       class="nav-link {% if request.resolver_match.url_name == 'profile' %}active{% endif %}">
                         Мой профиль
                     </a>
 
-                    <a href="{% url 'adaptation' %}">
+                    <a href="{% url 'adaptation' %}"
+                       class="nav-link {% if request.resolver_match.url_name == 'adaptation' %}active{% endif %}">
                         Рекомендации
                     </a>
 
                     <form method="post"
                           action="{% url 'logout' %}">
+
                         {% csrf_token %}
-                        <button type="submit">Выйти</button>
+
+                        <button type="submit"
+                                class="logout-button">
+                            Выйти
+                        </button>
+
                     </form>
+
                 </nav>
 
             {% endif %}
 
         </div>
+
     </header>
 
-    <main>
-        {% if messages %}
-            {% for message in messages %}
-                <div class="message" role="status">
-                    {{ message }}
-                </div>
-            {% endfor %}
-        {% endif %}
+    <main id="main-content"
+          class="{% if not user.is_authenticated %}auth-main{% endif %}">
+
+        {% for message in messages %}
+            <div class="message" role="status">
+                {{ message }}
+            </div>
+        {% endfor %}
+
         {% block content %}
         {% endblock %}
+
     </main>
 
+    <footer class="site-footer">
+
+        <div>
+            <strong>DaySpace</strong>
+            <span>Ваш день в одном пространстве.</span>
+        </div>
+
+        <small>© {% now "Y" %} DaySpace</small>
+
+    </footer>
+
+    <dialog id="action-dialog"
+            class="action-dialog"
+            aria-labelledby="dialog-title">
+
+        <form method="dialog">
+
+            <h2 id="dialog-title"></h2>
+
+            <p id="dialog-description"></p>
+
+            <label id="dialog-field" hidden>
+
+                Название привычки
+
+                <input type="text"
+                       id="dialog-input"
+                       maxlength="150"
+                       required
+                       disabled>
+
+            </label>
+
+            <div class="dialog-actions">
+
+                <button type="submit"
+                        value="cancel"
+                        class="secondary-button"
+                        formnovalidate>
+                    Отмена
+                </button>
+
+                <button type="submit"
+                        value="confirm"
+                        id="dialog-confirm">
+                    Подтвердить
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
 </body>
+
 </html>

@@ -1,0 +1,928 @@
+/* ========================================
+   1. Дизайн-система
+   ======================================== */
+
+:root {
+    --primary: #315b49;
+    --primary-dark: #203d32;
+    --primary-light: #e3ebe4;
+
+    --background: #f3f5f2;
+    --surface: #ffffff;
+    --text: #253b32;
+    --muted: #687970;
+    --border: #dfe6df;
+    --danger: #a64c4c;
+
+    --radius: 16px;
+    --shadow: 0 3px 16px rgba(32, 61, 50, 0.045);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--background);
+    color: var(--text);
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+main {
+    width: 100%;
+    max-width: 1280px;
+    margin: 32px auto;
+    padding: 0 28px;
+    flex: 1;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--primary-dark);
+    line-height: 1.35;
+}
+
+h1 {
+    font-size: clamp(25px, 3vw, 34px);
+    letter-spacing: -0.7px;
+}
+
+h2 {
+    font-size: 22px;
+    letter-spacing: -0.3px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+a {
+    text-underline-offset: 3px;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    transition:
+        background 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+button:not(:disabled):active {
+    transform: translateY(1px);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #91b5a0;
+    outline-offset: 3px;
+}
+
+input:not([type="checkbox"]):not([type="hidden"]) {
+    min-height: 43px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    background: var(--surface);
+}
+
+.tile {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 24px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+#habits-section,
+#entertainment,
+#news {
+    scroll-margin-top: 24px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    padding: 12px;
+    background: white;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+
+/* ========================================
+   2. Шапка и навигация
+   ======================================== */
+
+.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 28px;
+}
+
+.site-header .header-inner {
+    max-width: 1224px;
+    margin: 0 auto;
+    gap: 24px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary-dark);
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 13px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand-text strong {
+    font-size: 24px;
+    letter-spacing: -0.7px;
+}
+
+.brand-text small {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.site-nav {
+    gap: 8px !important;
+}
+
+.nav-link {
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--muted);
+    transition: background 0.18s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+.logout-button {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--border);
+}
+
+.logout-button:hover {
+    background: var(--primary-light);
+}
+
+
+/* ========================================
+   3. Приветствие и профиль
+   ======================================== */
+
+.dashboard-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.dashboard-welcome h1 {
+    margin: 6px 0 10px;
+}
+
+.welcome-date {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.dashboard-welcome .muted {
+    margin: 5px 0;
+}
+
+.welcome-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 50%;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.welcome-profile p,
+.welcome-profile a {
+    font-size: 12px;
+}
+
+.quick-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.quick-navigation a {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 6px 12px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.quick-navigation a:hover {
+    background: var(--primary-light);
+}
+
+
+/* ========================================
+   4. Календарь и привычки
+   ======================================== */
+
+.dashboard-grid {
+    gap: 20px;
+}
+
+.calendar-navigation {
+    padding: 5px 0;
+}
+
+.calendar-navigation a {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    background: var(--background);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.calendar-navigation a:hover {
+    background: var(--primary-light);
+}
+
+.calendar th {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.calendar td {
+    height: 45px;
+    transition: background 0.15s ease;
+}
+
+.calendar td a {
+    min-height: 41px;
+    border-radius: 8px;
+}
+
+.calendar td:not(.selected) a:hover {
+    background: var(--primary-light);
+}
+
+.calendar td.selected {
+    background: var(--primary);
+}
+
+.habit-row {
+    gap: 10px;
+    padding: 13px 0;
+}
+
+.habit-row label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.habit-checkbox {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.habit-checkbox:disabled {
+    cursor: not-allowed;
+}
+
+.icon-button {
+    width: 34px;
+    height: 34px;
+    display: inline-grid;
+    place-items: center;
+    padding: 0;
+    border-radius: 8px;
+    background: #edf2ee;
+    color: var(--primary);
+}
+
+.delete-habit:hover {
+    color: var(--danger);
+    background: #f6e7e7;
+}
+
+progress {
+    height: 9px;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #e7ede8;
+    vertical-align: middle;
+}
+
+progress::-webkit-progress-bar {
+    background: #e7ede8;
+    border-radius: 20px;
+}
+
+progress::-webkit-progress-value {
+    background: var(--primary);
+    border-radius: 20px;
+}
+
+progress::-moz-progress-bar {
+    background: var(--primary);
+    border-radius: 20px;
+}
+
+.history-tile {
+    grid-column: 1 / -1;
+}
+
+.history-note {
+    font-size: 13px;
+}
+
+.history-tile ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.history-tile li {
+    padding: 8px 14px;
+    background: var(--background);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   5. Регистрация и авторизация
+   ======================================== */
+
+.auth-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 34px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.register-card {
+    max-width: 500px;
+}
+
+.auth-symbol {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 30px;
+}
+
+.auth-card h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    font-size: 27px;
+}
+
+.auth-description {
+    margin: 0 0 26px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-form .form-field {
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.auth-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-form input:not([type="hidden"]) {
+    width: 100%;
+    padding: 11px 13px;
+}
+
+.field-help {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.55;
+}
+
+.field-help ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+.primary-button {
+    min-height: 45px;
+    background: var(--primary);
+    font-weight: 500;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.auth-bottom {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-bottom a {
+    font-weight: 600;
+}
+
+.errorlist {
+    padding-left: 20px;
+    font-size: 13px;
+    color: var(--danger);
+}
+
+
+/* ========================================
+   6. Настройки профиля
+   ======================================== */
+
+.profile-settings {
+    max-width: 760px;
+}
+
+.profile-settings .form-field input {
+    width: 100%;
+}
+
+.interest-options > div {
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.interest-options label {
+    width: 100%;
+    padding: 12px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.interest-options label:hover {
+    background: var(--primary-light);
+}
+
+
+/* ========================================
+   7. Развлечения
+   ======================================== */
+
+.entertainment-section {
+    margin: 32px 0;
+}
+
+.entertainment-grid {
+    gap: 20px;
+}
+
+.entertainment-grid .tile {
+    padding: 24px;
+}
+
+.entertainment-grid .tile h2 {
+    font-size: 19px;
+}
+
+.entertainment-grid p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.affirmation-tile {
+    padding: 26px;
+    border-radius: var(--radius);
+    background: linear-gradient(
+        120deg,
+        #dfe9df,
+        #edf3e9
+    );
+}
+
+.affirmation-tile blockquote {
+    font-size: clamp(19px, 2.4vw, 25px);
+}
+
+.tarot-visual {
+    width: 88px;
+    height: 132px;
+    margin: 12px auto;
+}
+
+.dice-face {
+    margin: 24px auto;
+}
+
+.horoscope-tile p {
+    max-width: 310px;
+}
+
+
+/* ========================================
+   8. Новостная лента
+   ======================================== */
+
+.news-section {
+    padding: 26px;
+}
+
+.news-grid {
+    gap: 16px;
+    align-items: stretch;
+}
+
+.news-card {
+    padding: 20px;
+    box-shadow: none;
+}
+
+.news-card h3 {
+    font-size: 17px;
+    line-height: 1.45;
+    margin: 12px 0 8px;
+}
+
+.news-meta {
+    margin: 0 0 10px;
+    font-size: 12px;
+}
+
+.recommendation-reason {
+    margin: 0;
+    font-size: 12px;
+}
+
+.recommendation-reason p {
+    margin: 4px 0;
+}
+
+.category-tag {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 10px;
+}
+
+.score-info {
+    margin-top: auto;
+    font-size: 12px;
+    gap: 6px 12px;
+}
+
+.feedback-actions {
+    margin-top: 0;
+    padding-top: 12px;
+}
+
+.feedback-button {
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+.news-toolbar {
+    border: 1px solid var(--border);
+    background: var(--background);
+}
+
+.filter-chip {
+    font-size: 13px;
+}
+
+
+/* ========================================
+   9. Модальные окна
+   ======================================== */
+
+.action-dialog {
+    width: calc(100% - 32px);
+    max-width: 440px;
+    max-height: calc(100% - 32px);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    color: var(--text);
+    background: var(--surface);
+    box-shadow: 0 18px 60px #203d3230;
+}
+
+.action-dialog[open] {
+    animation: dialog-appear 0.2s ease-out;
+}
+
+.action-dialog::backdrop {
+    background: rgba(25, 40, 32, 0.45);
+    backdrop-filter: blur(3px);
+}
+
+.action-dialog h2 {
+    margin: 0 0 12px;
+}
+
+.action-dialog p {
+    color: var(--muted);
+    margin: 0 0 20px;
+}
+
+#dialog-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+#dialog-input {
+    width: 100%;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.secondary-button {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.secondary-button:hover {
+    background: #d5e2d7;
+}
+
+.danger-button {
+    background: var(--danger);
+    color: white;
+}
+
+.danger-button:hover {
+    background: #8b3d3d;
+}
+
+@keyframes dialog-appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========================================
+   10. Подвал
+   ======================================== */
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 22px max(28px, calc((100% - 1224px) / 2));
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    background: var(--surface);
+    font-size: 12px;
+}
+
+.site-footer div {
+    display: flex;
+    flex-direction: column;
+}
+
+.site-footer strong {
+    color: var(--primary);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   11. Адаптивность
+   ======================================== */
+
+@media (min-width: 1150px) {
+
+    .news-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .dashboard-welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .welcome-profile {
+        width: 100%;
+    }
+
+    .site-header .header-inner {
+        gap: 14px;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    main {
+        padding: 0 16px;
+        margin: 22px auto;
+    }
+
+    .site-header {
+        padding: 14px 16px;
+    }
+
+    .site-nav {
+        width: 100%;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .tile,
+    .news-section {
+        padding: 18px;
+    }
+
+    .auth-card {
+        padding: 24px;
+    }
+
+    .interest-options > div {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        padding: 18px 16px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    main {
+        padding: 0 12px;
+    }
+
+    .tile {
+        padding: 14px;
+    }
+
+    .calendar {
+        border-spacing: 2px;
+    }
+
+    .calendar td a {
+        min-height: 36px;
+    }
+
+    .calendar th {
+        font-size: 11px;
+    }
+
+    .auth-card {
+        padding: 20px;
+    }
+
+    .brand-text strong {
+        font-size: 21px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .action-dialog,
+    .tarot-visual.revealed,
+    .loading-spinner {
+        animation: none;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}

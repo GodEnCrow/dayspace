@@ -13,6 +13,13 @@ from recommendations.services import get_recommended_news
 from .models import Category, NewsSource, NewsArticle
 from .services import fetch_source
 
+from django.core.cache import cache
+from django.urls import reverse
+
+from .views import (
+    REFRESH_LOCK_KEY,
+    REFRESH_COOLDOWN_KEY,
+)
 
 TEST_RSS = b"""
 <rss version="2.0">
@@ -165,4 +172,238 @@ class NewsTests(TestCase):
         self.assertEqual(
             articles[0].id,
             sport_article.id,
+        )
+
+class NewsRefreshTests(TestCase):
+
+    def setUp(self):
+
+        self.user = User.objects.create_user(
+            username="refresh_user",
+            password="TestPassword123!",
+        )
+
+        self.client.force_login(self.user)
+
+        self.url = reverse("news-refresh")
+
+        self.category = Category.objects.create(
+            name="Технологии",
+            slug="technology",
+        )
+
+        self.source = NewsSource.objects.create(
+            name="Test source",
+            rss_url="https://example.com/rss",
+            category=self.category,
+        )
+
+        self.cache_keys = [
+            REFRESH_LOCK_KEY,
+            REFRESH_COOLDOWN_KEY,
+        ]
+
+        cache.delete_many(self.cache_keys)
+
+        self.addCleanup(
+            cache.delete_many,
+            self.cache_keys,
+        )
+
+    # 1. Успешное обновление
+    @patch("news.services.fetch_source")
+    def test_successful_refresh(self, mock_fetch):
+
+        mock_fetch.return_value = 3
+
+        response = self.client.post(
+            self.url,
+            {
+                "date": "2026-12-15",
+                "category": "technology",
+            },
+        )
+
+        self.assertEqual(
+            response.status_code,
+            302,
+        )
+
+        self.assertEqual(
+            response.url,
+            "/?date=2026-12-15&category=technology#news",
+        )
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertEqual(
+            notice["level"],
+            "success",
+        )
+
+        self.assertIn(
+            "Добавлено публикаций: 3",
+            notice["text"],
+        )
+
+        mock_fetch.assert_called_once()
+
+    # 2. Частичная недоступность источников
+    @patch("news.services.fetch_source")
+    def test_partial_failure(self, mock_fetch):
+
+        NewsSource.objects.create(
+            name="Second source",
+            rss_url="https://example.com/second/rss",
+            category=self.category,
+        )
+
+        mock_fetch.side_effect = [4, None]
+
+        self.client.post(self.url)
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertEqual(
+            notice["level"],
+            "warning",
+        )
+
+        self.assertIn(
+            "Недоступных источников: 1",
+            notice["text"],
+        )
+
+        self.assertEqual(
+            mock_fetch.call_count,
+            2,
+        )
+
+    # 3. Все источники недоступны
+    @patch("news.services.fetch_source")
+    def test_all_sources_unavailable(self, mock_fetch):
+
+        mock_fetch.return_value = None
+
+        NewsArticle.objects.create(
+            source=self.source,
+            category=self.category,
+            title="Previously loaded article",
+            url="https://example.com/old",
+        )
+
+        self.client.post(self.url)
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertEqual(
+            notice["level"],
+            "warning",
+        )
+
+        self.assertIn(
+            "Не удалось обновить новости",
+            notice["text"],
+        )
+
+        self.assertEqual(
+            NewsArticle.objects.count(),
+            1,
+        )
+
+    # 4. Защита от слишком частого обновления
+    @patch("news.services.fetch_source")
+    def test_refresh_cooldown(self, mock_fetch):
+
+        mock_fetch.return_value = 0
+
+        self.client.post(self.url)
+        self.client.post(self.url)
+
+        mock_fetch.assert_called_once()
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertIn(
+            "недавно обновлялись",
+            notice["text"],
+        )
+
+    # 5. Защита от одновременного обновления
+    @patch("news.services.fetch_source")
+    def test_refresh_lock(self, mock_fetch):
+
+        cache.set(
+            REFRESH_LOCK_KEY,
+            True,
+            timeout=300,
+        )
+
+        self.client.post(self.url)
+
+        mock_fetch.assert_not_called()
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertIn(
+            "уже обновляются",
+            notice["text"],
+        )
+
+    # 6. Запрет GET-запроса
+    def test_get_not_allowed(self):
+
+        response = self.client.get(self.url)
+
+        self.assertEqual(
+            response.status_code,
+            405,
+        )
+
+    # 7. Запрет обновления без авторизации
+    @patch("news.services.fetch_source")
+    def test_unauthenticated_refresh(self, mock_fetch):
+
+        self.client.logout()
+
+        response = self.client.post(self.url)
+
+        self.assertEqual(
+            response.status_code,
+            302,
+        )
+
+        mock_fetch.assert_not_called()
+
+    # 8. Отсутствие активных источников
+    @patch("news.services.fetch_source")
+    def test_no_active_sources(self, mock_fetch):
+
+        self.source.is_active = False
+
+        self.source.save(
+            update_fields=["is_active"]
+        )
+
+        self.client.post(self.url)
+
+        mock_fetch.assert_not_called()
+
+        notice = self.client.session[
+            "news_refresh_notice"
+        ]
+
+        self.assertIn(
+            "Нет активных источников",
+            notice["text"],
         )

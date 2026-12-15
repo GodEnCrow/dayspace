@@ -15,6 +15,89 @@
         и оценки публикаций.
     </p>
 
+    <div class="news-toolbar">
+
+        <div class="news-update-info">
+
+            <small class="muted">
+                Последнее успешное обновление
+            </small>
+
+            {% if last_news_update %}
+
+                <strong>
+                    {{ last_news_update|date:"d.m.Y H:i" }}
+                </strong>
+
+            {% else %}
+
+                <span>Новости ещё не загружены</span>
+
+            {% endif %}
+
+        </div>
+
+        <form id="news-refresh-form"
+              method="post"
+              action="{% url 'news-refresh' %}">
+
+            {% csrf_token %}
+
+            <input type="hidden"
+                   name="date"
+                   value="{{ selected_date|date:'Y-m-d' }}">
+
+            <input type="hidden"
+                   name="category"
+                   value="{{ selected_category }}">
+
+            <button id="news-refresh-button"
+                    type="submit"
+                    class="refresh-button">
+
+                <span class="refresh-icon"
+                      aria-hidden="true">↻</span>
+
+                <span id="refresh-button-text">
+                    Обновить новости
+                </span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <div id="news-loading"
+         class="news-loading"
+         role="status"
+         hidden>
+
+        <span class="loading-spinner"
+              aria-hidden="true"></span>
+
+        <div>
+            <strong>Обновляем новости...</strong>
+
+            <p>
+                Получаем публикации из RSS-источников.
+                Это может занять некоторое время.
+            </p>
+        </div>
+
+    </div>
+
+    {% if news_refresh_notice %}
+
+        <div class="refresh-notice {{ news_refresh_notice.level }}"
+             role="status">
+
+            {{ news_refresh_notice.text }}
+
+        </div>
+
+    {% endif %}
+
     <div class="news-filters">
 
         <a href="?date={{ selected_date|date:'Y-m-d' }}#news"
@@ -170,7 +253,8 @@
                     Пока нет доступных публикаций.
                 {% else %}
                     Новости ещё не загружены.
-                    Выполните команду fetch_news.
+                    Нажмите «Обновить новости»,
+                    чтобы получить публикации.
                 {% endif %}
             </p>
 

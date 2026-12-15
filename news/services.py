@@ -7,7 +7,7 @@ import requests
 from django.utils import timezone
 from django.utils.html import strip_tags
 
-from .models import NewsArticle
+from .models import NewsArticle, NewsSource
 
 
 def fetch_source(source, limit=30):
@@ -104,3 +104,27 @@ def fetch_source(source, limit=30):
         )
 
         return None
+
+def refresh_news_sources():
+    sources = list(
+        NewsSource.objects.filter(
+            is_active=True
+        ).select_related("category")
+    )
+
+    created_count = 0
+    failed_count = 0
+
+    for source in sources:
+        result = fetch_source(source)
+
+        if result is None:
+            failed_count += 1
+        else:
+            created_count += result
+
+    return {
+        "sources": len(sources),
+        "created": created_count,
+        "failed": failed_count,
+    }

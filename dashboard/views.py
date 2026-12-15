@@ -2,7 +2,7 @@ import calendar
 from datetime import date, timedelta
 
 from django.contrib.auth.decorators import login_required
-from django.db.models import Count
+from django.db.models import Count, Max
 from django.shortcuts import render
 from django.utils import timezone
 
@@ -143,6 +143,15 @@ def dashboard_view(request):
             is_active=True,
             last_success__isnull=False,
         ).exists(),
+        "last_news_update": NewsSource.objects.filter(
+            is_active=True,
+        ).aggregate(
+            latest=Max("last_success")
+        )["latest"],
+        "news_refresh_notice": request.session.pop(
+            "news_refresh_notice",
+            None,
+        ),
         "entertainment": get_daily_entertainment(
             request.user,
             selected_date,

@@ -647,3 +647,122 @@ progress {
         animation: none;
     }
 }
+
+/* Панель обновления новостей */
+
+.news-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    margin: 20px 0;
+    background: #f5f7f5;
+    border-radius: 12px;
+}
+
+.news-update-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+}
+
+.refresh-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+}
+
+.refresh-icon {
+    font-size: 20px;
+    line-height: 1;
+}
+
+
+/* Состояние загрузки */
+
+.news-loading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    background: #edf3ee;
+    border-radius: 10px;
+}
+
+.news-loading[hidden] {
+    display: none;
+}
+
+.news-loading p {
+    margin: 4px 0 0;
+    color: #66766e;
+    font-size: 14px;
+}
+
+.loading-spinner {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    border: 3px solid #ccd9d0;
+    border-top-color: #385f4f;
+    border-radius: 50%;
+    animation: spinner-rotate 0.8s linear infinite;
+}
+
+@keyframes spinner-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Результат обновления */
+
+.refresh-notice {
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.refresh-notice.success {
+    background: #e3ebe4;
+    color: #385f4f;
+}
+
+.refresh-notice.warning {
+    background: #fff6e5;
+    color: #765b26;
+}
+
+.refresh-notice.error {
+    background: #f4dede;
+    color: #a13f3f;
+}
+
+@media (max-width: 600px) {
+
+    .news-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .refresh-button {
+        width: 100%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .loading-spinner {
+        animation: none;
+    }
+
+}

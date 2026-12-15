@@ -38,3 +38,6 @@ Thumbs.db
 
 # PyCharm
 .idea/
+
+# AI conversation history
+docs/ai_history/

@@ -7,6 +7,7 @@ from django.utils import timezone
 
 from .models import Profile
 
+from news.models import Category
 
 class AccountsTests(TestCase):
 
@@ -104,4 +105,92 @@ class AccountsTests(TestCase):
         self.assertNotIn(
             "_auth_user_id",
             self.client.session,
+        )
+
+class ProfileTests(TestCase):
+
+    def setUp(self):
+        self.user = User.objects.create_user(
+            username="profileuser",
+            first_name="Тест",
+            password="TestPassword123!",
+        )
+
+        self.profile = Profile.objects.create(
+            user=self.user,
+            birth_date=date(2000, 2, 28),
+        )
+
+        self.category = Category.objects.create(
+            name="Наука",
+            slug="science",
+        )
+
+        self.client.force_login(self.user)
+
+    def test_zodiac_sign(self):
+        self.assertEqual(
+            self.profile.zodiac_sign,
+            "Рыбы",
+        )
+
+        self.profile.birth_date = date(2000, 3, 21)
+
+        self.assertEqual(
+            self.profile.zodiac_sign,
+            "Овен",
+        )
+
+    def test_update_profile(self):
+        response = self.client.post(
+            reverse("profile"),
+            {
+                "first_name": "Новое имя",
+                "birth_date": "2001-05-15",
+                "interests": [self.category.id],
+            },
+        )
+
+        self.assertRedirects(
+            response,
+            reverse("profile"),
+        )
+
+        self.user.refresh_from_db()
+        self.profile.refresh_from_db()
+
+        self.assertEqual(
+            self.user.first_name,
+            "Новое имя",
+        )
+
+        self.assertEqual(
+            self.profile.birth_date,
+            date(2001, 5, 15),
+        )
+
+        self.assertTrue(
+            self.profile.interests.filter(
+                id=self.category.id
+            ).exists()
+        )
+
+    def test_invalid_birth_date(self):
+        tomorrow = timezone.localdate() + timedelta(days=1)
+
+        response = self.client.post(
+            reverse("profile"),
+            {
+                "first_name": "Тест",
+                "birth_date": tomorrow.isoformat(),
+            },
+        )
+
+        self.assertEqual(response.status_code, 200)
+
+        self.profile.refresh_from_db()
+
+        self.assertEqual(
+            self.profile.birth_date,
+            date(2000, 2, 28),
         )

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Мой профиль | DaySpace{% endblock %}
+
+{% block content %}
+
+<a href="{% url 'dashboard' %}">
+    ← Вернуться в личный кабинет
+</a>
+
+<h2>Настройки профиля</h2>
+
+<section class="tile profile-settings">
+
+    {% if profile %}
+        <p>Возраст: {{ profile.age }}</p>
+
+        <p>
+            Знак зодиака: {{ profile.zodiac_sign }}
+        </p>
+    {% endif %}
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.non_field_errors }}
+
+        <div class="form-field">
+            {{ form.first_name.label_tag }}
+            {{ form.first_name }}
+            {{ form.first_name.errors }}
+        </div>
+
+        <div class="form-field">
+            {{ form.birth_date.label_tag }}
+            {{ form.birth_date }}
+            {{ form.birth_date.errors }}
+        </div>
+
+        <h3>Мои интересы</h3>
+
+        <p class="muted">
+            Выбранные категории будут учитываться
+            при формировании новостной подборки.
+        </p>
+
+        <div class="interest-options">
+            {{ form.interests }}
+        </div>
+
+        {{ form.interests.errors }}
+
+        <button type="submit">
+            Сохранить настройки
+        </button>
+    </form>
+
+</section>
+
+{% endblock %}

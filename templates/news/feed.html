@@ -1,0 +1,93 @@
+<section class="tile news-section">
+
+    <div class="section-heading">
+
+        <h2>Новости для вас</h2>
+
+        <a href="{% url 'profile' %}">
+            Настроить интересы
+        </a>
+
+    </div>
+
+    <p class="muted">
+        Подборка формируется на основе ваших интересов.
+    </p>
+
+    {% if unavailable_sources %}
+        <div class="news-warning" role="status">
+            Некоторые источники временно недоступны.
+
+            {% for source in unavailable_sources %}
+                <p>
+                    {{ source.name }} —
+                    {{ source.category.name }}
+                </p>
+            {% endfor %}
+
+            Ранее загруженные новости остаются доступны.
+        </div>
+    {% endif %}
+
+    <div class="news-grid">
+
+        {% for article in articles %}
+
+            <article class="news-card">
+
+                <span class="category-tag">
+                    {{ article.category.name }}
+                </span>
+
+                <h3>
+                    <a href="{{ article.url }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        {{ article.title }}
+
+                    </a>
+                </h3>
+
+                <p class="news-meta">
+                    {{ article.source.name }}
+
+                    {% if article.published_at %}
+                        · {{ article.published_at|date:"d.m.Y H:i" }}
+                    {% else %}
+                        · Дата публикации неизвестна
+                    {% endif %}
+                </p>
+
+                <p class="recommendation-reason">
+
+                    {% if article.score > 0 %}
+                        Совпадает с вашими интересами.
+                    {% else %}
+                        Подборка по свежести публикаций.
+                    {% endif %}
+
+                </p>
+
+                <small>
+                    Приоритет: {{ article.score }}
+                </small>
+
+            </article>
+
+        {% empty %}
+
+            <p>
+                {% if news_loaded %}
+                    Пока нет доступных публикаций.
+                {% else %}
+                    Новости ещё не загружены.
+                    Выполните команду fetch_news.
+                {% endif %}
+            </p>
+
+        {% endfor %}
+
+    </div>
+
+</section>

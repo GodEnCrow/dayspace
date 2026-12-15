@@ -11,7 +11,16 @@
 </h2>
 
 {% if user.profile %}
-    <p>Возраст: {{ user.profile.age }}</p>
+    <p>
+        Возраст: {{ user.profile.age }}
+        · {{ user.profile.zodiac_sign }}
+    </p>
+{% else %}
+    <p>
+        <a href="{% url 'profile' %}">
+            Заполнить профиль
+        </a>
+    </p>
 {% endif %}
 
 <section class="dashboard-grid">
@@ -167,11 +176,7 @@
     </section>
 
 </section>
-
-<form method="post" action="{% url 'logout' %}">
-    {% csrf_token %}
-    <button type="submit">Выйти</button>
-</form>
+{% include "news/feed.html" %}
 
 <script src="{% static 'js/habits.js' %}" defer></script>
 

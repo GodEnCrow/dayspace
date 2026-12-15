@@ -8,6 +8,8 @@ from django.utils import timezone
 
 from habits.models import Habit, HabitCompletion
 
+from news.models import NewsSource
+from recommendations.services import get_recommended_news
 
 @login_required
 def dashboard_view(request):
@@ -119,6 +121,14 @@ def dashboard_view(request):
         "completed_count": completed_count,
         "progress": progress,
         "completions": completions,
+        "articles": get_recommended_news(request.user),
+        "unavailable_sources": NewsSource.objects.filter(
+            is_active=True,
+        ).exclude(last_error=""),
+        "news_loaded": NewsSource.objects.filter(
+            is_active=True,
+            last_success__isnull=False,
+        ).exists(),
     }
 
     return render(

@@ -15,10 +15,45 @@
 <body>
 
     <header>
-        <h1>DaySpace</h1>
+        <div class="header-inner">
+
+            <h1>
+                <a href="{% url 'dashboard' %}">
+                    DaySpace
+                </a>
+            </h1>
+
+            {% if user.is_authenticated %}
+
+                <nav>
+                    <a href="{% url 'dashboard' %}">
+                        Главная
+                    </a>
+
+                    <a href="{% url 'profile' %}">
+                        Мой профиль
+                    </a>
+
+                    <form method="post"
+                          action="{% url 'logout' %}">
+                        {% csrf_token %}
+                        <button type="submit">Выйти</button>
+                    </form>
+                </nav>
+
+            {% endif %}
+
+        </div>
     </header>
 
     <main>
+        {% if messages %}
+            {% for message in messages %}
+                <div class="message" role="status">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
         {% block content %}
         {% endblock %}
     </main>

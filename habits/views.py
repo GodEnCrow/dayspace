@@ -5,14 +5,14 @@ from rest_framework.response import Response
 
 from .models import Habit, HabitCompletion
 from .serializers import (
-    HabitSerializer,
     CompletionSerializer,
+    HabitSerializer,
 )
 
 
 class HabitViewSet(viewsets.ModelViewSet):
     serializer_class = HabitSerializer
-    permission_classes = [IsAuthenticated]
+    permission_classes = (IsAuthenticated,)
 
     def get_queryset(self):
         return Habit.objects.filter(

@@ -6,14 +6,13 @@ from django.urls import reverse
 from django.utils import timezone
 
 from accounts.models import Profile
-from news.models import Category, NewsSource, NewsArticle
+from news.models import Category, NewsArticle, NewsSource
 
-from .models import NewsFeedback, AdaptationEvent
+from .models import AdaptationEvent, NewsFeedback
 from .services import (
-    save_feedback,
     get_adaptive_weight,
-    get_category_weights,
     get_recommended_news,
+    save_feedback,
 )
 
 

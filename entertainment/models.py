@@ -23,7 +23,7 @@ class DailyEntertainment(models.Model):
     )
 
     class Meta:
-        constraints = [
+        constraints = [  # noqa: RUF012
             models.UniqueConstraint(
                 fields=["user", "date"],
                 name="unique_daily_entertainment",
@@ -40,7 +40,7 @@ class DailyEntertainment(models.Model):
             ),
         ]
 
-        ordering = ["-date"]
+        ordering = ["-date"]  # noqa: RUF012
 
     def __str__(self):
         return f"{self.user} — {self.date}"

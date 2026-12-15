@@ -1,9 +1,8 @@
 from django import forms
 from django.contrib.auth.forms import UserCreationForm
 from django.contrib.auth.models import User
-from .models import Profile
 
-from .models import validate_birth_date
+from .models import Profile, validate_birth_date
 
 
 class RegistrationForm(UserCreationForm):
@@ -43,13 +42,13 @@ class ProfileForm(forms.ModelForm):
     class Meta:
         model = Profile
 
-        fields = [
+        fields = [  # noqa: RUF012
             "first_name",
             "birth_date",
             "interests",
         ]
 
-        widgets = {
+        widgets = {  # noqa: RUF012
             "birth_date": forms.DateInput(
                 attrs={"type": "date"},
                 format="%Y-%m-%d",

@@ -3,9 +3,9 @@ import random
 
 from .content import (
     AFFIRMATIONS,
-    ZODIAC_THEMES,
     HOROSCOPE_TEMPLATES,
     TAROT_CARDS,
+    ZODIAC_THEMES,
 )
 from .models import DailyEntertainment
 

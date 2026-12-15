@@ -13,7 +13,7 @@ class Habit(models.Model):
     is_active = models.BooleanField(default=True)
 
     class Meta:
-        ordering = ["id"]
+        ordering = ["id"]  # noqa: RUF012
 
     def __str__(self):
         return self.name
@@ -28,13 +28,13 @@ class HabitCompletion(models.Model):
     date = models.DateField()
 
     class Meta:
-        constraints = [
+        constraints = [  # noqa: RUF012
             models.UniqueConstraint(
                 fields=["habit", "date"],
                 name="unique_habit_completion",
             ),
         ]
-        ordering = ["-date"]
+        ordering = ["-date"]  # noqa: RUF012
 
     def __str__(self):
         return f"{self.habit.name} — {self.date}"

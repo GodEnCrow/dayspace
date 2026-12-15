@@ -8,13 +8,13 @@ from django.utils import timezone
 
 from accounts.models import Profile
 
-from .models import DailyEntertainment
 from .content import AFFIRMATIONS, TAROT_CARDS
+from .models import DailyEntertainment
 from .services import (
-    get_affirmation,
-    get_horoscope,
-    get_daily_entertainment,
     draw_tarot,
+    get_affirmation,
+    get_daily_entertainment,
+    get_horoscope,
     roll_dice,
 )
 

@@ -1,0 +1,4090 @@
+[
+{
+  "model": "news.category",
+  "pk": 1,
+  "fields": {
+    "name": "Технологии",
+    "slug": "technology"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 2,
+  "fields": {
+    "name": "Искусственный интеллект",
+    "slug": "ai"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 3,
+  "fields": {
+    "name": "Наука",
+    "slug": "science"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 4,
+  "fields": {
+    "name": "Бизнес",
+    "slug": "business"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 5,
+  "fields": {
+    "name": "Спорт",
+    "slug": "sport"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 6,
+  "fields": {
+    "name": "Культура",
+    "slug": "culture"
+  }
+},
+{
+  "model": "news.category",
+  "pk": 7,
+  "fields": {
+    "name": "Здоровье",
+    "slug": "health"
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 1,
+  "fields": {
+    "name": "Ведомости",
+    "rss_url": "https://www.vedomosti.ru/rss/rubric/technology",
+    "category": 1,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:37.104Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 2,
+  "fields": {
+    "name": "Хабр",
+    "rss_url": "https://habr.com/ru/rss/hubs/artificial_intelligence/articles/",
+    "category": 2,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:37.704Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 3,
+  "fields": {
+    "name": "МК",
+    "rss_url": "https://www.mk.ru/rss/science/index.xml",
+    "category": 3,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:38.030Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 4,
+  "fields": {
+    "name": "Ведомости",
+    "rss_url": "https://www.vedomosti.ru/rss/rubric/business",
+    "category": 4,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:38.446Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 5,
+  "fields": {
+    "name": "МК",
+    "rss_url": "https://www.mk.ru/rss/sport/index.xml",
+    "category": 5,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:38.777Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 6,
+  "fields": {
+    "name": "МК",
+    "rss_url": "https://www.mk.ru/rss/culture/index.xml",
+    "category": 6,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:39.087Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newssource",
+  "pk": 7,
+  "fields": {
+    "name": "АиФ",
+    "rss_url": "https://aif.ru/rss/health.php",
+    "category": 7,
+    "is_active": true,
+    "last_success": "2026-12-15T13:33:39.427Z",
+    "last_error": ""
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 1,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Росстат вложится в системы резервирования данных",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/15/1420773-rosstat-vlozhitsya-v-sistemi-rezervirovaniya-dannih",
+    "published_at": "2026-12-14T21:20:04Z",
+    "fetched_at": "2026-12-15T00:41:22.096Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 2,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Иностранные компании добровольно отдают администрирование доменами в России",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/15/1420769-administrirovanie-domenami-v-rossii",
+    "published_at": "2026-12-14T21:18:42Z",
+    "fetched_at": "2026-12-15T00:41:22.100Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 3,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Мах появился в App Store под другим именем",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/14/1420487-mah-poyavilsya-app-store",
+    "published_at": "2026-12-14T05:00:22Z",
+    "fetched_at": "2026-12-15T00:41:22.104Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 4,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "«МСП банк» приостановил прием заявок на льготные кредиты для малого IT-бизнеса",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/14/1420441-msp-bank-priostanovil-priem-zayavok",
+    "published_at": "2026-12-13T21:13:48Z",
+    "fetched_at": "2026-12-15T00:41:22.108Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 5,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Художникам вручен аналог Шнобеля: новости, которые вы могли пропустить",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/12/1420103-hudozhnikam-vruchen",
+    "published_at": "2026-12-12T07:36:24Z",
+    "fetched_at": "2026-12-15T00:41:22.111Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 6,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Провайдеры домашнего интернета стали привлекать абонентов большими скидками",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/11/1419890-provaideri-domashnego-interneta",
+    "published_at": "2026-12-10T21:08:06Z",
+    "fetched_at": "2026-12-15T00:41:22.115Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 7,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Правительство рассмотрит создание подземных ЦОДов в шахтах Воркуты",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/10/1419786-sozdanie-tsodov-vorkuti",
+    "published_at": "2026-12-10T13:16:14Z",
+    "fetched_at": "2026-12-15T00:41:22.118Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 8,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Оператору дронов ООО «БАС» могут передать морское и наземное беспилотие",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/10/1419528-bas-mogut-peredat-morskoe-nazemnoe-bespilotie",
+    "published_at": "2026-12-09T21:43:17Z",
+    "fetched_at": "2026-12-15T00:41:22.122Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 9,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "ТЭК поделится с операторами связи электроэнергией на 70 участках трасс",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/10/1419542-tek-podelitsya-s-operatorami-svyazi-elektroenergiei",
+    "published_at": "2026-12-09T21:37:48Z",
+    "fetched_at": "2026-12-15T00:41:22.125Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 10,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Минпромторг отклонил 93% заявок на поддержку внедрения промышленного ПО",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/10/1419541-minpromtorg-otklonil-93-zayavok-na-podderzhku",
+    "published_at": "2026-12-09T21:37:28Z",
+    "fetched_at": "2026-12-15T00:41:22.128Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 11,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Турецкий девелопер Enka сдал в аренду дата-центр в Москве",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/09/1419120-enka-sdal-v-arendu-data-tsentr-v-moskve",
+    "published_at": "2026-12-08T21:24:32Z",
+    "fetched_at": "2026-12-15T00:41:22.131Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 12,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Ритейлеры и маркетплейсы столкнулись с дефицитом российской робототехники",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/09/1419107-riteileri-marketpleisi-stolknulis-s-defitsitom",
+    "published_at": "2026-12-08T21:22:34Z",
+    "fetched_at": "2026-12-15T00:41:22.134Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 13,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "IT-бизнес предлагает ввести квоту на внедрение ИИ в нацпроектах технолидерства",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/09/1419106-it-biznes-predlagaet-vvesti-kvotu",
+    "published_at": "2026-12-08T21:21:58Z",
+    "fetched_at": "2026-12-15T00:41:22.138Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 14,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Минэк обозначил планы по проработке ответственности для ИИ-агентов",
+    "url": "https://www.vedomosti.ru/economics/articles/2026/12/08/1419065-minek-oboznachil-plani",
+    "published_at": "2026-12-08T15:31:00Z",
+    "fetched_at": "2026-12-15T00:41:22.142Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 15,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Сквозь миллионы световых лет: первые снимки телескопа «Нэнси Грейс Роман»",
+    "url": "https://www.vedomosti.ru/technology/galleries/2026/12/08/1418996-snimki-teleskopa",
+    "published_at": "2026-12-08T13:55:09Z",
+    "fetched_at": "2026-12-15T00:41:22.145Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 16,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Около 40% молодых людей рассказали о сложностях самостоятельно мыслить без ИИ",
+    "url": "https://www.vedomosti.ru/society/articles/2026/12/08/1418801-samostoyatelno-mislit-bez-ii",
+    "published_at": "2026-12-07T21:25:04Z",
+    "fetched_at": "2026-12-15T00:41:22.148Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 17,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "В «МТС линке» сменился генеральный директор",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/08/1418807-v-mts-linke-smenilsya-generalnii-direktor",
+    "published_at": "2026-12-07T21:19:41Z",
+    "fetched_at": "2026-12-15T00:41:22.152Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 18,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Путин разрешил передавать ЦОДы во временное управление",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/08/1418806-putin-razreshil-peredavat-tsodi",
+    "published_at": "2026-12-07T21:19:17Z",
+    "fetched_at": "2026-12-15T00:41:22.155Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 19,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Слишком выгодно для клиента",
+    "url": "https://www.vedomosti.ru/technology/columns/2026/12/08/1418803-slishkom-vigodno-dlya-klienta",
+    "published_at": "2026-12-07T21:15:46Z",
+    "fetched_at": "2026-12-15T00:41:22.158Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 20,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "В России лесосеки планируют обследовать с помощью дронов",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/07/1418459-lesoseki-planiruyut-obsledovat-s-pomoschyu-dronov",
+    "published_at": "2026-12-06T21:13:54Z",
+    "fetched_at": "2026-12-15T00:41:22.161Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 21,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Минпромторг выделит до 600 млн рублей на создание пяти центров робототехники",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/07/1418441-sozdanie-pyati-tsentrov-robototehniki",
+    "published_at": "2026-12-06T21:12:19Z",
+    "fetched_at": "2026-12-15T00:41:22.165Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 22,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Андроиды выходят на смену: кто и зачем ставит гуманоидов на конвейер",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/06/1417438-androidi-vihodyat",
+    "published_at": "2026-12-06T05:35:06Z",
+    "fetched_at": "2026-12-15T00:41:22.168Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 23,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Новые грабители поездов: новости, которые вы могли пропустить",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/05/1418174-novie-grabiteli-poezdov",
+    "published_at": "2026-12-05T07:20:26Z",
+    "fetched_at": "2026-12-15T00:41:22.171Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 24,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Операторам связи впервые за 12 лет могут повысить плату за частоты",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/04/1417909-operatoram-svyazi-mogut-povisit-platu",
+    "published_at": "2026-12-03T21:11:29Z",
+    "fetched_at": "2026-12-15T00:41:22.174Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 25,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Для чего европейцам нужна своя объединенная микроэлектронная компания",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/04/1417896-dlya-chego-evropeitsam-obedinennaya-mikroelektronnaya-kompaniya",
+    "published_at": "2026-12-03T21:04:54Z",
+    "fetched_at": "2026-12-15T00:41:22.177Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 26,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Кремлевский чиновник рассказал, что идеология должна быть встроена в ИИ-модели",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/03/1417549-gosudarstvo-vstraivat",
+    "published_at": "2026-12-03T05:39:28Z",
+    "fetched_at": "2026-12-15T00:41:22.180Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 27,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "«Сбер» запустит социальную сеть для предпринимателей",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/03/1417526-sber-zapustit-sotsialnuyu-set",
+    "published_at": "2026-12-02T21:45:13Z",
+    "fetched_at": "2026-12-15T00:41:22.184Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 28,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Как новостная лента Telegram повлияет на просмотры каналов",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/03/1417537-novostnaya-lenta-telegram",
+    "published_at": "2026-12-02T21:37:19Z",
+    "fetched_at": "2026-12-15T00:41:22.188Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 29,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Минцифры предложило полностью предоплачивать контракты на «Гособлако»",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/02/1417393-kontrakti-na-gosoblako",
+    "published_at": "2026-12-02T13:52:21Z",
+    "fetched_at": "2026-12-15T00:41:22.191Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 30,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "«Яндекс» рассказал, как проходило восстановление после атак ВСУ на ЦОДы",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/02/1417386-vosstanovlenie-posle-atak",
+    "published_at": "2026-12-02T13:47:43Z",
+    "fetched_at": "2026-12-15T00:41:22.194Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 31,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Побыл техножрецом: собрал с Астрой терминал из Warhammer 40k, не заглядывая в код",
+    "url": "https://habr.com/ru/articles/1120114/?utm_campaign=1120114&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T21:01:06Z",
+    "fetched_at": "2026-12-15T00:41:22.785Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 32,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "OpenAI представили Skydive – новый революционный способ использовать комьютер",
+    "url": "https://habr.com/ru/articles/1120094/?utm_campaign=1120094&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T19:57:19Z",
+    "fetched_at": "2026-12-15T00:41:22.789Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 33,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "От чата с AI-финансовым аналитиком до сервиса",
+    "url": "https://habr.com/ru/articles/1120088/?utm_campaign=1120088&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T19:50:59Z",
+    "fetched_at": "2026-12-15T00:41:22.792Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 34,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "2026 глазами 2027 репозиториев GitHub",
+    "url": "https://habr.com/ru/articles/1120064/?utm_campaign=1120064&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T19:08:19Z",
+    "fetched_at": "2026-12-15T00:41:22.797Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 35,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Фронтенд скорее мёртв",
+    "url": "https://habr.com/ru/articles/1120068/?utm_campaign=1120068&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T19:02:31Z",
+    "fetched_at": "2026-12-15T00:41:22.799Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 36,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Гладко было в пулл-реквесте: тринадцать ловушек, в которые попадают ИИ-агенты, обосновывая свой код",
+    "url": "https://habr.com/ru/articles/1120046/?utm_campaign=1120046&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T18:18:39Z",
+    "fetched_at": "2026-12-15T00:41:22.803Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 37,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "300+ токенов в секунду на домашнем ноутбуке. Qwen4 35B на Basalt",
+    "url": "https://habr.com/ru/articles/1120034/?utm_campaign=1120034&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T17:40:25Z",
+    "fetched_at": "2026-12-15T00:41:22.807Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 38,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Привлекли клиентов на 702 924 рубля с помощью ИИ-квалификатора",
+    "url": "https://habr.com/ru/articles/1119826/?utm_campaign=1119826&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T17:29:21Z",
+    "fetched_at": "2026-12-15T00:41:22.810Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 39,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Скиллы для локальных LLM: не более 100 слов на навык",
+    "url": "https://habr.com/ru/articles/1120014/?utm_campaign=1120014&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T16:18:42Z",
+    "fetched_at": "2026-12-15T00:41:22.814Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 40,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "2 вайб-хакера взломали 80 госструктур США",
+    "url": "https://habr.com/ru/companies/bothub/articles/1119978/?utm_campaign=1119978&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T15:37:07Z",
+    "fetched_at": "2026-12-15T00:41:22.818Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 41,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "CIRG: как мир готовится к «прорыву» ИИ в криптоанализе",
+    "url": "https://habr.com/ru/companies/bothub/articles/1119962/?utm_campaign=1119962&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T14:39:37Z",
+    "fetched_at": "2026-12-15T00:41:22.822Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 42,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Дарио Амодеи стал «Человеком 2026 года» по версии TIME",
+    "url": "https://habr.com/ru/articles/1119960/?utm_campaign=1119960&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T14:36:41Z",
+    "fetched_at": "2026-12-15T00:41:22.828Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 43,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как DeepSeek V4.1 Flash 1214 смоделировал «Луноход-1» на чистом WebGL",
+    "url": "https://habr.com/ru/articles/1119948/?utm_campaign=1119948&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T14:25:33Z",
+    "fetched_at": "2026-12-15T00:41:22.832Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 44,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Кентавры против Киборгов",
+    "url": "https://habr.com/ru/articles/1119932/?utm_campaign=1119932&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T14:17:01Z",
+    "fetched_at": "2026-12-15T00:41:22.837Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 45,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "[Перевод] Почему мы видим сны?",
+    "url": "https://habr.com/ru/articles/1119930/?utm_campaign=1119930&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T14:03:41Z",
+    "fetched_at": "2026-12-15T00:41:22.841Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 46,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Исследователь с помощью ChatGPT нашёл закрытый ключ для технологии защиты медиаконтента HDCP",
+    "url": "https://habr.com/ru/articles/1119920/?utm_campaign=1119920&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:47:18Z",
+    "fetched_at": "2026-12-15T00:41:22.844Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 47,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Код за 20 долларов, генерация техдолга и агентная экономика: каким стал бэкенд в эпоху ИИ",
+    "url": "https://habr.com/ru/companies/runity/articles/1119914/?utm_campaign=1119914&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:36:05Z",
+    "fetched_at": "2026-12-15T00:41:22.848Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 48,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Мы научили одну программу понимать 20 ИИ-агентов. У каждого свой способ сказать «я жду вас» — и половина врёт",
+    "url": "https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:33:35Z",
+    "fetched_at": "2026-12-15T00:41:22.852Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 49,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "AI‑ассистент METRO показал рост выручки на пользователя более чем на 4% в ходе пилотного тестирования",
+    "url": "https://habr.com/ru/articles/1119908/?utm_campaign=1119908&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:28:48Z",
+    "fetched_at": "2026-12-15T00:41:22.856Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 50,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Научные работы про ИИ, агентов и все такое. Октябрь-2026: память, модели и агенты",
+    "url": "https://habr.com/ru/companies/ru_mts/articles/1112342/?utm_campaign=1112342&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:12:14Z",
+    "fetched_at": "2026-12-15T00:41:22.860Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 51,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
+    "url": "https://habr.com/ru/articles/1119888/?utm_campaign=1119888&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:07:14Z",
+    "fetched_at": "2026-12-15T00:41:22.863Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 52,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Вышла V4.1-Flash от DeepSeek",
+    "url": "https://habr.com/ru/companies/bothub/articles/1119892/?utm_campaign=1119892&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:04:53Z",
+    "fetched_at": "2026-12-15T00:41:22.867Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 53,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "[Перевод] Создание оружия в Blender с помощью LLM-агентов",
+    "url": "https://habr.com/ru/companies/ruvds/articles/1118452/?utm_campaign=1118452&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T13:01:13Z",
+    "fetched_at": "2026-12-15T00:41:22.870Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 54,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Вышел проект llm.asm — Qwen3.5-9B на обычной флешке ПК с RTX 3090 без Linux, Windows или CUDA",
+    "url": "https://habr.com/ru/articles/1119886/?utm_campaign=1119886&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T12:57:59Z",
+    "fetched_at": "2026-12-15T00:41:22.875Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 55,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Что ChatGPT ищет в интернете, когда его спрашивают про ваш бизнес: 106 прогонов и 922 поисковых запроса",
+    "url": "https://habr.com/ru/articles/1119884/?utm_campaign=1119884&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T12:54:12Z",
+    "fetched_at": "2026-12-15T00:41:22.879Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 56,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "[Перевод] Конец дашбордов: почему ИИ делает визуализацию ненужной для большинства пользователей",
+    "url": "https://habr.com/ru/companies/vktech/articles/1118418/?utm_campaign=1118418&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T12:42:15Z",
+    "fetched_at": "2026-12-15T00:41:22.882Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 57,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Что будет с SaaS, если пользователю проще навайбкодить фичу, чем дождаться релиза?",
+    "url": "https://habr.com/ru/articles/1119854/?utm_campaign=1119854&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T12:36:04Z",
+    "fetched_at": "2026-12-15T00:41:22.886Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 58,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Нам не хватало миллиона айтишников. Каких?",
+    "url": "https://habr.com/ru/articles/1119860/?utm_campaign=1119860&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T12:04:23Z",
+    "fetched_at": "2026-12-15T00:41:22.891Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 59,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "[Перевод] Разработка с помощью локальных LLM — наконец‑то реальность?",
+    "url": "https://habr.com/ru/companies/otus/articles/1119056/?utm_campaign=1119056&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T11:51:07Z",
+    "fetched_at": "2026-12-15T00:41:22.894Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 60,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "MWS проведет новогодний митап об ИИ и разработке",
+    "url": "https://habr.com/ru/companies/ru_mts/articles/1119850/?utm_campaign=1119850&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T11:45:22Z",
+    "fetched_at": "2026-12-15T00:41:22.898Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 61,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Появилось предсказание об отключении по всему миру интернета через 42 часа",
+    "url": "https://www.mk.ru/social/2026/12/15/poyavilos-predskazanie-ob-otklyuchenii-po-vsemu-miru-interneta-cherez-42-chasa.html",
+    "published_at": "2026-12-15T00:36:03Z",
+    "fetched_at": "2026-12-15T00:41:23.202Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 62,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Врачи назвали ранние признаки инфаркта, которые нельзя игнорировать",
+    "url": "https://www.mk.ru/science/2026/12/14/vrachi-nazvali-rannie-priznaki-infarkta-kotorye-nelzya-ignorirovat.html",
+    "published_at": "2026-12-14T16:52:39Z",
+    "fetched_at": "2026-12-15T00:41:23.206Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 63,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Эксперт рассказал, как убираться без вреда для здоровья перед Новым годом",
+    "url": "https://www.mk.ru/science/2026/12/14/ekspert-rasskazal-kak-ubiratsya-bez-vreda-dlya-zdorovya-pered-novym-godom.html",
+    "published_at": "2026-12-14T14:54:38Z",
+    "fetched_at": "2026-12-15T00:41:23.209Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 64,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Археологи нашли древнюю традицию удаления зубов у людей",
+    "url": "https://www.mk.ru/science/2026/12/14/arkheologi-nashli-drevnyuyu-tradiciyu-udaleniya-zubov-u-lyudey.html",
+    "published_at": "2026-12-14T13:21:45Z",
+    "fetched_at": "2026-12-15T00:41:23.213Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 65,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Глава Anthropic оценил вероятность уничтожения человечества нейросетями",
+    "url": "https://www.mk.ru/science/2026/12/14/glava-anthropic-ocenil-veroyatnost-unichtozheniya-chelovechestva-neyrosetyami.html",
+    "published_at": "2026-12-14T12:15:06Z",
+    "fetched_at": "2026-12-15T00:41:23.217Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 66,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Россиянам назвали бюджетную альтернативу классическому игристому вину",
+    "url": "https://www.mk.ru/science/2026/12/14/rossiyanam-nazvali-byudzhetnuyu-alternativu-klassicheskomu-igristomu-vinu.html",
+    "published_at": "2026-12-14T12:06:28Z",
+    "fetched_at": "2026-12-15T00:41:23.220Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 67,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Россиянам назвали овощи, которые нужно включить в зимний рацион",
+    "url": "https://www.mk.ru/science/2026/12/14/rossiyanam-nazvali-ovoshhi-kotorye-nuzhno-vklyuchit-v-zimniy-racion.html",
+    "published_at": "2026-12-14T11:11:49Z",
+    "fetched_at": "2026-12-15T00:41:23.225Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 68,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Вернуться в прошлое и начать жить заново: ученые сделали невозможное, пока только с клетками",
+    "url": "https://www.mk.ru/science/2026/12/14/vernutsya-v-proshloe-i-nachat-zhit-zanovo-uchenye-sdelali-nevozmozhnoe-poka-tolko-s-kletkami.html",
+    "published_at": "2026-12-14T11:06:11Z",
+    "fetched_at": "2026-12-15T00:41:23.228Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 69,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Археологи нашли связанный с древним культом артефакт",
+    "url": "https://www.mk.ru/science/2026/12/14/arkheologi-nashli-svyazannyy-s-drevnim-kultom-artefakt.html",
+    "published_at": "2026-12-14T10:59:00Z",
+    "fetched_at": "2026-12-15T00:41:23.231Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 70,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Врач объяснила причины возникновения бессилия и сонливости зимой",
+    "url": "https://www.mk.ru/science/2026/12/14/vrach-obyasnila-prichiny-vozniknoveniya-bessiliya-i-sonlivosti-zimoy.html",
+    "published_at": "2026-12-14T08:54:46Z",
+    "fetched_at": "2026-12-15T00:41:23.235Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 71,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Астрофизики РАН показали видео гигантского протуберанца, оторвавшегося от Солнца",
+    "url": "https://www.mk.ru/science/2026/12/14/astrofiziki-pokazalivideo-gigantskogo-protuberanca-otorvavshegosya-ot-solnca.html",
+    "published_at": "2026-12-14T06:27:26Z",
+    "fetched_at": "2026-12-15T00:41:23.239Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 72,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Оценено строительство миллиона центров обработки данных в космосе",
+    "url": "https://www.mk.ru/science/2026/12/14/oceneno-stroitelstvo-milliona-centrov-obrabotki-dannykh-v-kosmose.html",
+    "published_at": "2026-12-14T06:08:02Z",
+    "fetched_at": "2026-12-15T00:41:23.242Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 73,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, какие продукты связаны со снижением риска диабета на треть",
+    "url": "https://www.mk.ru/science/2026/12/14/uchyonye-vyyasnili-kakie-produkty-svyazany-so-snizheniem-riska-diabeta-na-tret.html",
+    "published_at": "2026-12-14T04:09:37Z",
+    "fetched_at": "2026-12-15T00:41:23.245Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 74,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Ранние признаки болезни Альцгеймера оказались разными у женщин и мужчин",
+    "url": "https://www.mk.ru/social/2026/12/14/rannie-priznaki-bolezni-alcgeymera-okazalas-raznymi-u-zhenshhin-i-muzhchin.html",
+    "published_at": "2026-12-14T00:51:29Z",
+    "fetched_at": "2026-12-15T00:41:23.249Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 75,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Стало известно, с чем не смог справиться искусственный интеллект",
+    "url": "https://www.mk.ru/social/2026/12/14/stalo-izvestno-s-chem-ne-smog-spravitsya-iskusstvennyy-intellekt.html",
+    "published_at": "2026-12-13T23:10:05Z",
+    "fetched_at": "2026-12-15T00:41:23.253Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 76,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "На Западе предупредили о серьезном кризисе из-за развития искусственного интеллекта",
+    "url": "https://www.mk.ru/social/2026/12/14/na-zapade-predupredili-o-sereznom-krizise-iz-za-razvitiya-iskusstvennogo-intellekta.html",
+    "published_at": "2026-12-13T22:41:32Z",
+    "fetched_at": "2026-12-15T00:41:23.256Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 77,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Ученые рассказали об опасности, которую несет Эль-Ниньо",
+    "url": "https://www.mk.ru/science/2026/12/13/uchenye-rasskazali-ob-opasnosti-kotoruyu-neset-el-nino.html",
+    "published_at": "2026-12-13T17:31:16Z",
+    "fetched_at": "2026-12-15T00:41:23.259Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 78,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, что расстройство пищевого поведения лечится и в запущенных случаях",
+    "url": "https://www.mk.ru/science/2026/12/13/uchyonye-vyyasnili-chto-rasstroystvo-pishhevogo-povedeniya-lechitsya-i-v-zapushhennykh-sluchayakh.html",
+    "published_at": "2026-12-13T14:34:56Z",
+    "fetched_at": "2026-12-15T00:41:23.264Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 79,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "\"Вояджер-1\" неожиданно вышел на связь с учёными после сбоя",
+    "url": "https://www.mk.ru/science/2026/12/13/voyadzher-1-neozhidanno-vyshel-na-svyaz-s-uchyonymi-posle-sboya.html",
+    "published_at": "2026-12-13T13:45:43Z",
+    "fetched_at": "2026-12-15T00:41:23.267Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 80,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные нашли \"выключатель\" воспалительных процессов в организме",
+    "url": "https://www.mk.ru/science/2026/12/13/uchyonye-nashli-vyklyuchatel-vospalitelnykh-processov-v-organizme.html",
+    "published_at": "2026-12-13T13:28:02Z",
+    "fetched_at": "2026-12-15T00:41:23.271Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 81,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "В мире скоро может не остаться молотоголовых акул",
+    "url": "https://www.mk.ru/science/2026/12/13/v-mire-skoro-mozhet-ne-ostatsya-molotogolovykh-akul.html",
+    "published_at": "2026-12-13T12:09:20Z",
+    "fetched_at": "2026-12-15T00:41:23.274Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 82,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, как Солнце греет свою корону звуком",
+    "url": "https://www.mk.ru/science/2026/12/13/uchyonye-vyyasnili-kak-solnce-greet-svoyu-koronu-zvukom.html",
+    "published_at": "2026-12-13T11:47:30Z",
+    "fetched_at": "2026-12-15T00:41:23.277Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 83,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Чтение перестраивает мозг иначе, чем считали раньше",
+    "url": "https://www.mk.ru/science/2026/12/13/chtenie-perestraivaet-mozg-inache-chem-schitali-ranshe.html",
+    "published_at": "2026-12-13T10:14:48Z",
+    "fetched_at": "2026-12-15T00:41:23.281Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 84,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Российские ученые раскрыли секрет омоложения медузы: превращается в «новорожденную» под воздействием стресса",
+    "url": "https://www.mk.ru/science/2026/12/13/rossiyskie-uchenye-raskryli-sekret-omolozheniya-meduzy-prevrashhaetsya-v-novorozhdennuyu-pod-vozdeystviem-stressa.html",
+    "published_at": "2026-12-13T10:13:12Z",
+    "fetched_at": "2026-12-15T00:41:23.285Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 85,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "В Чехии нашли лагеря Карла Великого времён войны со славянами",
+    "url": "https://www.mk.ru/science/2026/12/13/v-chekhii-nashli-lagerya-karla-velikogo-vremyon-voyny-so-slavyanami.html",
+    "published_at": "2026-12-13T09:27:53Z",
+    "fetched_at": "2026-12-15T00:41:23.288Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 86,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, как готовка влияет на риск развития деменции",
+    "url": "https://www.mk.ru/science/2026/12/13/uchyonye-vyyasnili-kak-gotovka-vliyaet-na-risk-razvitiya-demencii.html",
+    "published_at": "2026-12-13T08:58:39Z",
+    "fetched_at": "2026-12-15T00:41:23.292Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 87,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Мышца, которую считали бесполезной, оказалась важна для женщин",
+    "url": "https://www.mk.ru/science/2026/12/13/myshca-kotoruyu-schitali-bespoleznoy-okazalas-vazhna-dlya-zhenshhin.html",
+    "published_at": "2026-12-13T08:29:24Z",
+    "fetched_at": "2026-12-15T00:41:23.296Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 88,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, как ртуть, войны и засуха добили цивилизацию майя",
+    "url": "https://www.mk.ru/science/2026/12/13/uchyonye-vyyasnili-kak-rtut-voyny-i-zasukha-dobili-civilizaciyu-mayya.html",
+    "published_at": "2026-12-13T08:15:06Z",
+    "fetched_at": "2026-12-15T00:41:23.299Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 89,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Ученый назвал главные астрономические события 2027 года",
+    "url": "https://www.mk.ru/science/2026/12/13/uchenyy-nazval-glavnye-astronomicheskie-sobytiya-2027-goda.html",
+    "published_at": "2026-12-13T05:04:11Z",
+    "fetched_at": "2026-12-15T00:41:23.303Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 90,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "СМИ: баскетболисты из США бегут с Украины",
+    "url": "https://www.mk.ru/science/2026/12/13/smi-basketbolisty-iz-ssha-begut-s-ukrainy.html",
+    "published_at": "2026-12-13T02:49:00Z",
+    "fetched_at": "2026-12-15T00:41:23.307Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 91,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Власти Приморья перенесли запрет на перевалку угля в регионе на 2028–2030 годы",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/15/1420781-vlasti-primorya-perenesli-zapret",
+    "published_at": "2026-12-14T21:23:37Z",
+    "fetched_at": "2026-12-15T00:41:23.686Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 92,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "«Норникель» ожидает роста дефицита палладия на мировом рынке в 2027 году",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/15/1420768-rosta-defitsita-palladiya",
+    "published_at": "2026-12-14T21:18:26Z",
+    "fetched_at": "2026-12-15T00:41:23.691Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 93,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Владелец ТЦ «Аура» требует повысить сумму иска к Finn Flare до 19 млн рублей",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/15/1420789-vladelets-tts-aura",
+    "published_at": "2026-12-14T21:16:11Z",
+    "fetched_at": "2026-12-15T00:41:23.695Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 94,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "«Магнит» договорился о продаже 29,7% акций",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420729-magnit-prodazhe",
+    "published_at": "2026-12-14T16:55:49Z",
+    "fetched_at": "2026-12-15T00:41:23.699Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 95,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Что показали на крупнейшем в Китае авиасалоне Airshow China",
+    "url": "https://www.vedomosti.ru/business/galleries/2026/12/14/1420651-airshow-china",
+    "published_at": "2026-12-14T16:52:53Z",
+    "fetched_at": "2026-12-15T00:41:23.702Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 96,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "США продлили разрешение на ряд финансовых операций в рамках «Сахалина-2»",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420723-ssha-prodlili-razreshenie",
+    "published_at": "2026-12-14T16:37:24Z",
+    "fetched_at": "2026-12-15T00:41:23.705Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 97,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "За 20 дней 4 работавших на АЭС «Руппур» специалиста умерли от сердечных болезней",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420697-sotrudnika-aes-ruppur",
+    "published_at": "2026-12-14T15:00:20Z",
+    "fetched_at": "2026-12-15T00:41:23.709Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 98,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Запасы газа в хранилищах стран Европы достигли исторического минимума",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420678-zapasi-gaza",
+    "published_at": "2026-12-14T14:03:07Z",
+    "fetched_at": "2026-12-15T00:41:23.713Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 99,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Группа S7 выкупила товарные знаки обанкротившейся авиакомпании «Трансаэро»",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420681-gruppa-s7-vikupila",
+    "published_at": "2026-12-14T14:02:14Z",
+    "fetched_at": "2026-12-15T00:41:23.717Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 100,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Юрист ожидает оттока рекламодателей из Telegram и YouTube",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420633-ottoka-reklamodatelei",
+    "published_at": "2026-12-14T12:51:39Z",
+    "fetched_at": "2026-12-15T00:41:23.720Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 101,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Кабмин отменил требование о доле сельхозвыручки в 70% для получения льгот в АПК",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420648-kabmin-otmenil",
+    "published_at": "2026-12-14T12:49:23Z",
+    "fetched_at": "2026-12-15T00:41:23.725Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 102,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Новак: энергокризис может перестроить мировую торговлю нефтью и газом",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420620-energokrizis-mozhet-perestroit",
+    "published_at": "2026-12-14T11:36:06Z",
+    "fetched_at": "2026-12-15T00:41:23.728Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 103,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Россияне увеличивают траты на алкоголь для новогоднего стола",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420566-trati-na-alkogol",
+    "published_at": "2026-12-14T09:25:04Z",
+    "fetched_at": "2026-12-15T00:41:23.731Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 104,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Группа «Аэрофлот» за 11 месяцев перевезла 50,7 млн пассажиров",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420571-gruppa-aeroflot",
+    "published_at": "2026-12-14T10:03:50Z",
+    "fetched_at": "2026-12-15T00:41:23.735Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 105,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Спрос на имитированную красную икру вырос на 12% за год",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/14/1420539-spros-na-imitirovannuyu",
+    "published_at": "2026-12-14T08:32:20Z",
+    "fetched_at": "2026-12-15T00:41:23.739Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 106,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Предельный размер пошлины на вывоз подсолнечного масла могут продлить на квартал",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420456-predelnii-razmer-poshlini-na-vivoz-masla",
+    "published_at": "2026-12-13T21:20:56Z",
+    "fetched_at": "2026-12-15T00:41:23.743Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 107,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Подсчеты «Ведомостей»: индекс бензобака в Европе упал на 9%",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420431-indeks-benzobaka-v-evrope-upal",
+    "published_at": "2026-12-13T21:20:29Z",
+    "fetched_at": "2026-12-15T00:41:23.747Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 108,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Власти смогут создавать специальные формирования для перевозки грузов",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420447-spetsialnie-formirovaniya-dlya-perevozki-gruzov",
+    "published_at": "2026-12-13T21:17:55Z",
+    "fetched_at": "2026-12-15T00:41:23.750Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 109,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Эксперты ожидают увеличения экспорта СПГ из России в 2027 году",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420444-eksperti-ozhidayut-uvelicheniya-eksporta-spg",
+    "published_at": "2026-12-13T21:14:33Z",
+    "fetched_at": "2026-12-15T00:41:23.754Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 110,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Сеть кафе-пекарен «Волконский» выйдет на рынок оптовых поставок",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/14/1420442-volkonskii-viidet-na-rinok-optovih-postavok",
+    "published_at": "2026-12-13T21:14:09Z",
+    "fetched_at": "2026-12-15T00:41:23.757Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 111,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Vietnam Airlines возьмет в лизинг 19 Boeing 737 Max на $3,3 млрд",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/13/1420454-vietnam-airlines-vozmet-boeing",
+    "published_at": "2026-12-13T18:50:29Z",
+    "fetched_at": "2026-12-15T00:41:23.762Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 112,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Samsung может инвестировать $225,9 млн в разработчика ИИ-чипов Rebellions",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/13/1420420-samsung-mozhet-investirovat",
+    "published_at": "2026-12-13T15:12:59Z",
+    "fetched_at": "2026-12-15T00:41:23.765Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 113,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Минтранс предупредил о риске отмены рейсов из-за снегопада в Москве",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/13/1420406-mintrans-predupredil",
+    "published_at": "2026-12-13T12:43:55Z",
+    "fetched_at": "2026-12-15T00:41:23.769Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 114,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Минтранс предложил новые правила провоза ручной клади в метро",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/13/1420388-mintrans-predlozhil-novie",
+    "published_at": "2026-12-13T09:25:46Z",
+    "fetched_at": "2026-12-15T00:41:23.772Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 115,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Ни цента потомкам: как богачи оставляли детей без наследства",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/13/1419800-ni-tsenta-potomkam",
+    "published_at": "2026-12-13T04:31:35Z",
+    "fetched_at": "2026-12-15T00:41:23.777Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 116,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "«Аэрофлот» предупредил об изменениях в расписании из-за снегопада в Москве",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/12/1420328-aeroflot-predupredil",
+    "published_at": "2026-12-12T13:59:32Z",
+    "fetched_at": "2026-12-15T00:41:23.780Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 117,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Хакеры украли данные более 575 000 пассажиров трех авиакомпаний Европы",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/12/1420320-hakeri-ukrali-dannie",
+    "published_at": "2026-12-12T12:52:14Z",
+    "fetched_at": "2026-12-15T00:41:23.783Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 118,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Ярославский вокзал в Москве закроют на реконструкцию с 15 декабря",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/12/1420319-yaroslavskii-zakroyut",
+    "published_at": "2026-12-12T12:42:37Z",
+    "fetched_at": "2026-12-15T00:41:23.787Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 119,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Что получит «Черкизово» от покупки колбасных заводов у «Останкино»",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/11/1420252-chto-poluchit-cherkizovo",
+    "published_at": "2026-12-11T19:55:49Z",
+    "fetched_at": "2026-12-15T00:41:23.791Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 120,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Azur Air намерена самостоятельно обслуживать двигатели для Boeing 757",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/11/1420232-azur-air-obsluzhivat-dvigateli",
+    "published_at": "2026-12-11T16:58:29Z",
+    "fetched_at": "2026-12-15T00:41:23.795Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 121,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Запрет ЕС на участие российских спортсменов в соревнованиях вызвал критику в Германии",
+    "url": "https://www.mk.ru/politics/2026/12/15/zapret-es-na-uchastie-rossiyskikh-sportsmenov-v-sorevnovaniyakh-vyzval-kritiku-v-germanii.html",
+    "published_at": "2026-12-15T00:19:18Z",
+    "fetched_at": "2026-12-15T00:41:24.052Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 122,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Без виз и перелетов через океан: UFC проведет два турнира в Казахстане",
+    "url": "https://www.mk.ru/sport/2026/12/15/bez-viz-i-pereletov-cherez-okean-ufc-provedet-dva-turnira-v-kazakhstane.html",
+    "published_at": "2026-12-14T22:37:20Z",
+    "fetched_at": "2026-12-15T00:41:24.059Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 123,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Будённовск примет командные соревнования Ставропольской лиги дзюдо",
+    "url": "https://kavkaz.mk.ru/sport/2026/12/15/budyonnovsk-primet-komandnye-sorevnovaniya-stavropolskoy-ligi-dzyudo.html",
+    "published_at": "2026-12-14T21:57:06Z",
+    "fetched_at": "2026-12-15T00:41:24.064Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 124,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Воронежские атлеты удостоены новых спортивных званий",
+    "url": "https://vrn.mk.ru/sport/2026/12/14/voronezhskie-atlety-udostoeny-novykh-sportivnykh-zvaniy.html",
+    "published_at": "2026-12-14T20:46:05Z",
+    "fetched_at": "2026-12-15T00:41:24.068Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 125,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Два дагестанских каратиста стали победителями Кубка России в Москве",
+    "url": "https://mkala.mk.ru/sport/2026/12/14/dva-dagestanskikh-karatista-stali-pobeditelyami-kubka-rossii-v-moskve.html",
+    "published_at": "2026-12-14T20:42:33Z",
+    "fetched_at": "2026-12-15T00:41:24.071Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 126,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Воронежский шахматист победил в финале Кубка России",
+    "url": "https://vrn.mk.ru/sport/2026/12/14/voronezhskiy-shakhmatist-pobedil-v-finale-kubka-rossii.html",
+    "published_at": "2026-12-14T19:09:14Z",
+    "fetched_at": "2026-12-15T00:41:24.074Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 127,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Воронежский «Буран» в гостях обыграл самарский ЦСК ВВС — 3:1",
+    "url": "https://vrn.mk.ru/sport/2026/12/14/voronezhskiy-buran-v-gostyakh-obygral-samarskiy-csk-vvs-3-1.html",
+    "published_at": "2026-12-14T18:45:52Z",
+    "fetched_at": "2026-12-15T00:41:24.077Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 128,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Волейболисты ХГПУ отыграли два сета и победили команду аграрного вуза",
+    "url": "https://www.mk-herson.ru/sport/2026/12/14/voleybolisty-khgpu-otygrali-dva-seta-i-pobedili-komandu-agrarnogo-vuza.html",
+    "published_at": "2026-12-14T18:45:34Z",
+    "fetched_at": "2026-12-15T00:41:24.081Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 129,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Воспитанницы скадовской студии «Фея» завоевали награды в Крыму и Москве",
+    "url": "https://www.mk-herson.ru/sport/2026/12/14/vospitannicy-skadovskoy-studii-feya-zavoevali-nagrady-v-krymu-i-moskve.html",
+    "published_at": "2026-12-14T17:30:33Z",
+    "fetched_at": "2026-12-15T00:41:24.084Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 130,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "ФК «Антоновка» одержал победу на детском футбольном турнире в Каланчаке",
+    "url": "https://www.mk-herson.ru/sport/2026/12/14/fk-antonovka-oderzhal-pobedu-na-detskom-futbolnom-turnire-v-kalanchake.html",
+    "published_at": "2026-12-14T17:15:22Z",
+    "fetched_at": "2026-12-15T00:41:24.088Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 131,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Туле открыли лыжную трассу с освещением до вечера",
+    "url": "https://tula.mk.ru/sport/2026/12/14/v-tule-otkryli-lyzhnuyu-trassu-s-osveshheniem-do-vechera.html",
+    "published_at": "2026-12-14T15:59:03Z",
+    "fetched_at": "2026-12-15T00:41:24.091Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 132,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "ISU будет отбирать турниры у стран за недопуск россиян, но ЧМ в Финляндии не тронут",
+    "url": "https://www.mk.ru/sport/2026/12/14/isu-budet-otbirat-turniry-u-stran-za-nedopusk-rossiyan-no-chm-v-finlyandii-ne-tronut.html",
+    "published_at": "2026-12-14T15:43:02Z",
+    "fetched_at": "2026-12-15T00:41:24.095Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 133,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В бассейне «Русский медведь» прошло новогоднее Первенство Серпухова по плаванию",
+    "url": "https://serp.mk.ru/sport/2026/12/14/v-basseyne-russkiy-medved-proshlo-novogodnee-pervenstvo-serpukhova-po-plavaniyu.html",
+    "published_at": "2026-12-14T15:30:06Z",
+    "fetched_at": "2026-12-15T00:41:24.098Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 134,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Анадыре прошел Кубок Деда Мороза по плаванию с беспрецедентным числом участников",
+    "url": "https://www.mk-chukotka.ru/sport/2026/12/15/v-anadyre-proshel-kubok-deda-moroza-po-plavaniyu-s-besprecedentnym-chislom-uchastnikov.html",
+    "published_at": "2026-12-14T15:12:27Z",
+    "fetched_at": "2026-12-15T00:41:24.101Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 135,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Псковские курсанты ФСИН завоевали три медали на межрегиональном турнире по панкратиону",
+    "url": "https://www.mk-pskov.ru/sport/2026/12/14/pskovskie-kursanty-fsin-zavoevali-tri-medali-na-mezhregionalnom-turnire-po-pankrationu.html",
+    "published_at": "2026-12-14T15:11:39Z",
+    "fetched_at": "2026-12-15T00:41:24.105Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 136,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Россиянка Маркова стала MVP клубного ЧМ и привела «Вакыфбанк» к пятому титулу",
+    "url": "https://www.mk.ru/sport/2026/12/14/rossiyanka-markova-stala-mvp-klubnogo-chm-i-privela-vakyfbank-k-pyatomu-titulu.html",
+    "published_at": "2026-12-14T14:38:42Z",
+    "fetched_at": "2026-12-15T00:41:24.108Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 137,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Политический ультиматум вместо спорта: как Европа отменяет Олимпиаду",
+    "url": "https://www.mk.ru/sport/2026/12/14/politicheskiy-ultimatum-vmesto-sporta-kak-evropa-otmenyaet-olimpiadu.html",
+    "published_at": "2026-12-14T14:27:43Z",
+    "fetched_at": "2026-12-15T00:41:24.111Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 138,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "«Рада только первому месту»: Трусова высказалась о своих выступлениях",
+    "url": "https://www.mk.ru/sport/2026/12/14/rada-tolko-pervomu-mestu-trusova-vyskazalas-o-svoikh-vystupleniyakh.html",
+    "published_at": "2026-12-14T14:20:07Z",
+    "fetched_at": "2026-12-15T00:41:24.115Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 139,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Кутюрье против топа UFC: Арман Царукян и Влад Быков проведут схватку в Дубае",
+    "url": "https://www.mk.ru/sport/2026/12/14/kutyure-protiv-topa-ufc-arman-carukyan-i-vlad-bykov-provedut-skhvatku-v-dubae.html",
+    "published_at": "2026-12-14T14:17:49Z",
+    "fetched_at": "2026-12-15T00:41:24.118Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 140,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Ермолинские футболисты выиграли \"Супер лигу\"",
+    "url": "https://www.mkkaluga.ru/sport/2026/12/14/ermolinskie-futbolisty-vyigrali-super-ligu.html",
+    "published_at": "2026-12-14T14:00:55Z",
+    "fetched_at": "2026-12-15T00:41:24.121Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 141,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "На первенстве России ленинградские ватерполистки обошли соперниц из Дзержинска",
+    "url": "https://www.mk-lenobl.ru/sport/2026/12/14/na-pervenstve-rossii-leningradskie-vaterpolistki-oboshli-sopernic-iz-dzerzhinska.html",
+    "published_at": "2026-12-14T13:54:59Z",
+    "fetched_at": "2026-12-15T00:41:24.126Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 142,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Пологовском округе День Конституции отметили спортивными эстафетами",
+    "url": "https://www.mk-zap.ru/sport/2026/12/14/v-pologovskom-okruge-den-konstitucii-otmetili-sportivnymi-estafetami.html",
+    "published_at": "2026-12-14T13:44:24Z",
+    "fetched_at": "2026-12-15T00:41:24.129Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 143,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Жителей Оксино приглашают на матчи по флорболу",
+    "url": "https://www.mk-nao.ru/sport/2026/12/14/zhiteley-oksino-priglashayut-na-matchi-po-florbolu.html",
+    "published_at": "2026-12-14T13:27:30Z",
+    "fetched_at": "2026-12-15T00:41:24.133Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 144,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Тюменские боксёры стали лучшими на чемпионате области",
+    "url": "https://tumen.mk.ru/sport/2026/12/14/tyumenskie-boksyory-stali-luchshimi-na-chempionate-oblasti.html",
+    "published_at": "2026-12-14T12:58:46Z",
+    "fetched_at": "2026-12-15T00:41:24.135Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 145,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "На крытом катке стадиона «Север» в Северодвинске прошёл фестиваль памяти Сергея Пятлина",
+    "url": "https://arh.mk.ru/sport/2026/12/14/na-krytom-katke-stadiona-sever-v-severodvinske-proshyol-festival-pamyati-sergeya-pyatlina.html",
+    "published_at": "2026-12-14T12:49:35Z",
+    "fetched_at": "2026-12-15T00:41:24.139Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 146,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Тюмень приняла всероссийский гимнастический турнир «Олимпийские надежды»",
+    "url": "https://tumen.mk.ru/sport/2026/12/14/tyumen-prinyala-vserossiyskiy-gimnasticheskiy-turnir-olimpiyskie-nadezhdy.html",
+    "published_at": "2026-12-14T12:30:30Z",
+    "fetched_at": "2026-12-15T00:41:24.142Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 147,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Сборная Заполярья взяла 11 медалей на турнире по универсальному бою в Волгограде",
+    "url": "https://murmansk.mk.ru/sport/2026/12/14/sbornaya-zapolyarya-vzyala-11-medaley-na-turnire-po-universalnomu-boyu-v-volgograde.html",
+    "published_at": "2026-12-14T12:07:13Z",
+    "fetched_at": "2026-12-15T00:41:24.146Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 148,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Запорожской области прошли соревнования по шашкам в честь Героев Отечества",
+    "url": "https://www.mk-zap.ru/sport/2026/12/14/v-zaporozhskoy-oblasti-proshli-sorevnovaniya-po-shashkam-v-chest-geroev-otechestva.html",
+    "published_at": "2026-12-14T12:00:22Z",
+    "fetched_at": "2026-12-15T00:41:24.150Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 149,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Названа дата начала следующего сезона РПЛ",
+    "url": "https://www.mk.ru/sport/2026/12/14/nazvana-data-nachala-sleduyushhego-sezona-rpl.html",
+    "published_at": "2026-12-14T11:57:45Z",
+    "fetched_at": "2026-12-15T00:41:24.154Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 150,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Спортсменки Калмыкии задают тон на выездных соревнованиях",
+    "url": "https://www.mk-kalm.ru/sport/2026/12/14/sportsmenki-kalmykii-zadayut-ton-na-vyezdnykh-sorevnovaniyakh.html",
+    "published_at": "2026-12-14T11:43:26Z",
+    "fetched_at": "2026-12-15T00:41:24.157Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 151,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Назван самый популярный мем 2026 года",
+    "url": "https://www.mk.ru/social/2026/12/15/nazvan-samyy-populyarnyy-mem-2026-goda.html",
+    "published_at": "2026-12-14T22:20:35Z",
+    "fetched_at": "2026-12-15T00:41:24.420Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 152,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Клава Кока превратилась в Надю из «Иронии судьбы»",
+    "url": "https://www.mk.ru/culture/2026/12/14/klava-koka-prevratilas-v-nadyu-iz-ironii-sudby.html",
+    "published_at": "2026-12-14T15:21:13Z",
+    "fetched_at": "2026-12-15T00:41:24.428Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 153,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Гардемарин Харатьян дослужился до генерала: В Малом поставили второй спектакль по пьесе Мединского",
+    "url": "https://www.mk.ru/culture/2026/12/14/gardemarin-kharatyan-dosluzhilsya-do-generala-v-malom-postavili-vtoroy-spektakl-po-pese-medinskogo.html",
+    "published_at": "2026-12-14T14:43:50Z",
+    "fetched_at": "2026-12-15T00:41:24.432Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 154,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Мадонна продолжает «увековечиваться»: выпустила теперь мегамикс",
+    "url": "https://www.mk.ru/culture/2026/12/14/madonna-prodolzhaet-uvekovechivatsya-vypustila-teper-megamiks.html",
+    "published_at": "2026-12-14T13:08:21Z",
+    "fetched_at": "2026-12-15T00:41:24.435Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 155,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Актер из сериалов «Легавый» и «Последний мент» скончался возрасте 58 лет",
+    "url": "https://www.mk.ru/culture/2026/12/14/akter-iz-serialov-legavyy-i-posledniy-ment-skonchalsya-vozraste-58-let.html",
+    "published_at": "2026-12-14T10:01:38Z",
+    "fetched_at": "2026-12-15T00:41:24.440Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 156,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Алена Свиридова, реинкарнация: чудо как хороша",
+    "url": "https://www.mk.ru/culture/2026/12/14/alena-sviridova-reinkarnaciya-chudo-kak-khorosha.html",
+    "published_at": "2026-12-14T05:20:06Z",
+    "fetched_at": "2026-12-15T00:41:24.444Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 157,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Служение искусству: воспоминания о Римасе Туминасе",
+    "url": "https://www.mk.ru/culture/2026/12/14/sluzhenie-iskusstvu-vospominaniya-o-rimase-tuminase.html",
+    "published_at": "2026-12-14T05:13:35Z",
+    "fetched_at": "2026-12-15T00:41:24.447Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 158,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Главная «редиска» Советского Союза: выяснилось, какие тайны хранит комедия «Джентльмены удачи»",
+    "url": "https://www.mk.ru/culture/2026/12/14/glavnaya-rediska-sovetskogo-soyuza-vyyasnilos-kakie-tayny-khranit-komediya-dzhentlmeny-udachi.html",
+    "published_at": "2026-12-14T03:30:00Z",
+    "fetched_at": "2026-12-15T00:41:24.451Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 159,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Культовую американскую рок-группу освистали на концерте в самом начале выступления по одной причине",
+    "url": "https://www.mk.ru/social/2026/12/14/kultovuyu-amerikanskuyu-rok-gruppu-osvistali-na-koncerte-v-samom-nachale-vystupleniya-po-odnoy-prichine.html",
+    "published_at": "2026-12-14T02:09:06Z",
+    "fetched_at": "2026-12-15T00:41:24.454Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 160,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Упал на стадионе: внезапно умер музыкант легендарной рок-группы Journey",
+    "url": "https://www.mk.ru/social/2026/12/14/upal-na-stadione-vnezapno-umer-muzykant-legendarnoy-rok-gruppy-journey.html",
+    "published_at": "2026-12-14T01:55:45Z",
+    "fetched_at": "2026-12-15T00:41:24.457Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 161,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Не стало звезды сериала «Каскадеры» Ли Мэйджорса",
+    "url": "https://www.mk.ru/culture/2026/12/13/ne-stalo-zvezdy-seriala-kaskadery-li-meydzhorsa.html",
+    "published_at": "2026-12-13T15:34:59Z",
+    "fetched_at": "2026-12-15T00:41:24.461Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 162,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Язык цветов научили читать в Музее Востока",
+    "url": "https://www.mk.ru/culture/2026/12/13/yazyk-cvetov-nauchili-chitat-v-muzee-vostoka.html",
+    "published_at": "2026-12-13T15:14:02Z",
+    "fetched_at": "2026-12-15T00:41:24.464Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 163,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Современные художники напомнили о том, как создавался Музей Ленина во времена Горбачева",
+    "url": "https://www.mk.ru/culture/2026/12/13/sovremennye-khudozhniki-napomnili-o-tom-kak-sozdavalsya-muzey-lenina-vo-vremena-gorbacheva.html",
+    "published_at": "2026-12-13T14:43:08Z",
+    "fetched_at": "2026-12-15T00:41:24.468Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 164,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "«Выстрел» из дырокола и музыкальная охота",
+    "url": "https://www.mk.ru/culture/2026/12/13/vystrel-iz-dyrokola-i-muzykalnaya-okhota.html",
+    "published_at": "2026-12-13T13:37:11Z",
+    "fetched_at": "2026-12-15T00:41:24.472Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 165,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Не стало звезды сериала «Кармелита» Николая Лекарева",
+    "url": "https://www.mk.ru/culture/2026/12/13/ne-stalo-zvezdy-seriala-karmelita-nikolaya-lekareva.html",
+    "published_at": "2026-12-13T09:59:11Z",
+    "fetched_at": "2026-12-15T00:41:24.476Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 166,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Посольство РФ прокомментировало проведение российского кинофестиваля в Париже",
+    "url": "https://www.mk.ru/culture/2026/12/12/posolstvo-rf-prokommentirovalo-provedenie-rossiyskogo-kinofestivalya-v-parizhe.html",
+    "published_at": "2026-12-12T20:39:34Z",
+    "fetched_at": "2026-12-15T00:41:24.479Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 167,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Союз писателей России увековечил в Майкопе память о сказочнике Евгении Шварце",
+    "url": "https://www.mk.ru/culture/2026/12/12/soyuz-pisateley-rossii-uvekovechil-v-maykope-pamyat-o-skazochnike-evgenii-shvarce.html",
+    "published_at": "2026-12-12T11:36:13Z",
+    "fetched_at": "2026-12-15T00:41:24.483Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 168,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Ничего себе погодка: дачу Чехова в Ялте засыпало снегом",
+    "url": "https://www.mk.ru/culture/2026/12/12/nichego-sebe-pogodka-dachu-chekhova-v-yalte-zasypalo-snegom.html",
+    "published_at": "2026-12-12T11:24:31Z",
+    "fetched_at": "2026-12-15T00:41:24.486Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 169,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "«Узнают в дурдоме»: Лещуков перед уходом из жизни рассказал о Баширове",
+    "url": "https://www.mk.ru/culture/2026/12/12/uznayut-v-durdome-leshhukov-pered-ukhodom-iz-zhizni-rasskazal-o-bashirove.html",
+    "published_at": "2026-12-12T09:57:02Z",
+    "fetched_at": "2026-12-15T00:41:24.491Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 170,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "«Коллаборация года»: как хандрящую Charli XCX взбодрила Мадонна",
+    "url": "https://www.mk.ru/culture/2026/12/12/kollaboraciya-goda-kak-khandryashhuyu-charli-xcx-vzbodrila-madonna.html",
+    "published_at": "2026-12-12T09:15:34Z",
+    "fetched_at": "2026-12-15T00:41:24.495Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 171,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Жизнь после срока: самое время спасать стариков и мужчин",
+    "url": "https://www.mk.ru/culture/2026/12/12/zhizn-posle-sroka-samoe-vremya-spasat-starikov-i-muzhchin.html",
+    "published_at": "2026-12-12T08:28:03Z",
+    "fetched_at": "2026-12-15T00:41:24.499Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 172,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Джоан Роулинг вынуждена пропустить премьеру сериала по «Гарри Поттеру»",
+    "url": "https://www.mk.ru/culture/2026/12/12/dzhoan-rouling-vynuzhdena-propustit-premeru-seriala-po-garri-potteru.html",
+    "published_at": "2026-12-12T05:47:48Z",
+    "fetched_at": "2026-12-15T00:41:24.502Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 173,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Уголовное дело стало «Моной Лизой» на выставке в театре",
+    "url": "https://www.mk.ru/culture/2026/12/11/ugolovnoe-delo-stalo-monoy-lizoy-na-vystavke-v-teatre.html",
+    "published_at": "2026-12-11T17:50:43Z",
+    "fetched_at": "2026-12-15T00:41:24.506Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 174,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Квентин Тарантино высказался об актерах-мужчинах",
+    "url": "https://www.mk.ru/culture/2026/12/11/kventin-tarantino-vyskazalsya-ob-akterakh-muzhchinakh.html",
+    "published_at": "2026-12-11T16:55:03Z",
+    "fetched_at": "2026-12-15T00:41:24.510Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 175,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Сериал «300 спартанцев» превратится в «Игру престолов»",
+    "url": "https://www.mk.ru/culture/2026/12/11/serial-300-spartancev-prevratitsya-v-igru-prestolov.html",
+    "published_at": "2026-12-11T16:24:49Z",
+    "fetched_at": "2026-12-15T00:41:24.514Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 176,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Меньшиков и Козловский с ИИ поздравили своего режиссера,  Петров и Хабенский обратились к собственному  интеллекту",
+    "url": "https://www.mk.ru/culture/2026/12/11/menshikov-i-kozlovskiy-pozdravili-svoego-rezhissera-s-ii-petrov-i-khabenskiy-obratilis-k-svoemu-intellektu.html",
+    "published_at": "2026-12-11T16:02:47Z",
+    "fetched_at": "2026-12-15T00:41:24.517Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 177,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "«Называли Беком из \"Бригады\"»: актёры рассказали о Николае Лещукове",
+    "url": "https://www.mk.ru/culture/2026/12/11/nazyvali-bekom-iz-brigady-aktyory-rasskazali-o-nikolae-leshhukove.html",
+    "published_at": "2026-12-11T15:52:51Z",
+    "fetched_at": "2026-12-15T00:41:24.521Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 178,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Светлана Аманова объяснила, каких персонажей сложнее играть: вымышленных или исторических",
+    "url": "https://www.mk.ru/culture/2026/12/11/svetlana-amanova-obyasnila-kakikh-personazhey-slozhnee-igrat-vymyshlennykh-ili-istoricheskikh.html",
+    "published_at": "2026-12-11T15:02:00Z",
+    "fetched_at": "2026-12-15T00:41:24.525Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 179,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Харатьян в стенах Малого театра напомнил, что учился в Щепкинском училище",
+    "url": "https://www.mk.ru/culture/2026/12/11/kharatyan-v-stenakh-malogo-teatra-napomnil-chto-uchilsya-v-shhepkinskom-uchilishhe.html",
+    "published_at": "2026-12-11T14:53:26Z",
+    "fetched_at": "2026-12-15T00:41:24.529Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 180,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Умер актёр театра «Ромэн» Моисей Оглу",
+    "url": "https://www.mk.ru/culture/2026/12/11/umer-aktyor-teatra-romen-moisey-oglu.html",
+    "published_at": "2026-12-11T13:46:17Z",
+    "fetched_at": "2026-12-15T00:41:24.533Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 181,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Шпинат, кефир, голодание. Волочкова, Долина, Сигалова худеют к празднику",
+    "url": "https://aif.ru/culture/person/shpinat-kefir-golodanie-volochkova-dolina-sigalova-hudeyut-k-prazdniku",
+    "published_at": "2026-12-14T21:48:05Z",
+    "fetched_at": "2026-12-15T00:41:24.825Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 182,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Авакумов день. Что можно и что нельзя делать 15 декабря 2026 года",
+    "url": "https://aif.ru/health/avakumov-den-chto-mozhno-i-chto-nelzya-delat-15-dekabrya-2026-goda",
+    "published_at": "2026-12-14T13:39:17Z",
+    "fetched_at": "2026-12-15T00:41:24.830Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 183,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Чемпион по негемовому. Один постный продукт, который содержит много железа",
+    "url": "https://aif.ru/food/products/chempion-po-negemovomu-odin-postnyy-produkt-kotoryy-soderzhit-mnogo-zheleza",
+    "published_at": "2026-12-14T12:22:39Z",
+    "fetched_at": "2026-12-15T00:41:24.834Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 184,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Посижу на салатике. Почему нельзя голодать после праздника",
+    "url": "https://aif.ru/food/diet/posizhu-na-salatike-pochemu-nelzya-golodat-posle-prazdnika",
+    "published_at": "2026-12-14T11:24:59Z",
+    "fetched_at": "2026-12-15T00:41:24.838Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 185,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Новогодний «сюрприз». Зачем нужна мазь от повреждений?",
+    "url": "https://aif.ru/health/leksprav/novogodniy-syurpriz-zachem-nuzhna-maz-ot-povrezhdeniy?erid=2W5zFJbyA26",
+    "published_at": "2026-12-14T09:50:23Z",
+    "fetched_at": "2026-12-15T00:41:24.841Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 186,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Чекап на коньках. Где бесплатно проверить здоровье в Москве зимой 2026–2027",
+    "url": "https://aif.ru/moscow/medicine/chekap-na-konkah-gde-besplatno-proverit-zdorove-v-moskve-zimoy-2026-2027",
+    "published_at": "2026-12-14T08:49:06Z",
+    "fetched_at": "2026-12-15T00:41:24.845Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 187,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Небесная помощь. Врач-онколог Вихлянов о спасении в полетах и на земле",
+    "url": "https://aif.ru/health/life/nebesnaya-pomoshch-vrach-onkolog-vihlyanov-o-spasenii-v-poletah-i-na-zemle",
+    "published_at": "2026-12-14T08:09:07Z",
+    "fetched_at": "2026-12-15T00:41:24.848Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 188,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Виноват или нет? Врач Черемушкин рассказал, приводит ли к раку микропластик",
+    "url": "https://aif.ru/health/life/vinovat-ili-net-vrach-cheremushkin-rasskazal-privodit-li-k-raku-mikroplastik",
+    "published_at": "2026-12-14T08:03:23Z",
+    "fetched_at": "2026-12-15T00:41:24.852Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 189,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Не фантастика! Найден обычный бытовой навык, снижающий риск деменции до 67%",
+    "url": "https://aif.ru/health/life/ne-fantastika-nayden-obychnyy-bytovoy-navyk-snizhayushchiy-risk-demencii-do-67",
+    "published_at": "2026-12-14T04:00:00Z",
+    "fetched_at": "2026-12-15T00:41:24.856Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 190,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Мясоеды победили вегетарианцев со счетом 5:4. Мясо очень полезно для мозга",
+    "url": "https://aif.ru/health/food/myasoedy-pobedili-vegetariancev-so-schetom-5-4-myaso-ochen-polezno-dlya-mozga",
+    "published_at": "2026-12-14T03:30:00Z",
+    "fetched_at": "2026-12-15T00:41:24.859Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 191,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "«Струя бобра на спирту». Врач скорой ведет дневник удивительных случаев",
+    "url": "https://aif.ru/society/people/-struya-bobra-na-spirtu-vrach-skoroy-vedet-dnevnik-udivitelnyh-sluchaev",
+    "published_at": "2026-12-14T02:00:00Z",
+    "fetched_at": "2026-12-15T00:41:24.863Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 192,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Рак неизвестности. Целью онколога Петрова было убрать ужас перед болезнью",
+    "url": "https://aif.ru/society/people/rak-neizvestnosti-celyu-onkologa-petrova-bylo-ubrat-uzhas-pered-boleznyu",
+    "published_at": "2026-12-13T21:01:00Z",
+    "fetched_at": "2026-12-15T00:41:24.867Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 193,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Тревога из печени. Учёные выяснили, почему голодный человек злится",
+    "url": "https://aif.ru/health/psychologic/trevoga-iz-pecheni-uchyonye-vyyasnili-pochemu-golodnyy-chelovek-zlitsya",
+    "published_at": "2026-12-13T17:17:24Z",
+    "fetched_at": "2026-12-15T00:41:24.870Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 194,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Шопоголизма нет. Что заставляет скупать все подряд?",
+    "url": "https://aif.ru/health/psychologic/shopogolizma-net-chto-zastavlyaet-skupat-vse-podryad",
+    "published_at": "2026-12-13T13:39:51Z",
+    "fetched_at": "2026-12-15T00:41:24.874Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 195,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "День пророка Наума. Что можно и что нельзя делать 14 декабря 2026 года",
+    "url": "https://aif.ru/health/den-proroka-nauma-chto-mozhno-i-chto-nelzya-delat-14-dekabrya-2026-goda",
+    "published_at": "2026-12-13T10:05:00Z",
+    "fetched_at": "2026-12-15T00:41:24.879Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 196,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Шум убивает. Учёные выяснили, что ломает не только сон, но и психику",
+    "url": "https://aif.ru/health/life/shum-ubivaet-uchyonye-vyyasnili-chto-lomaet-ne-tolko-son-no-i-psihiku",
+    "published_at": "2026-12-13T06:05:35Z",
+    "fetched_at": "2026-12-15T00:41:24.882Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 197,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Кутежное пьянство: что это такое и чем оно опасно",
+    "url": "https://aif.ru/health/life/kutezhnoe-pyanstvo-chto-eto-takoe-i-chem-ono-opasno",
+    "published_at": "2026-12-13T05:39:56Z",
+    "fetched_at": "2026-12-15T00:41:24.886Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 198,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Будут ли магнитные бури сегодня, 13 декабря 2026 года?",
+    "url": "https://aif.ru/health/life/budut-li-magnitnye-buri-segodnya-13-dekabrya-2026-goda",
+    "published_at": "2026-12-13T05:20:27Z",
+    "fetched_at": "2026-12-15T00:41:24.890Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 199,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Разобрали по «косточкам». Чего больше в сале — вредного или полезного",
+    "url": "https://aif.ru/health/food/razobrali-po-kostochkam-chego-bolshe-v-sale-vrednogo-ili-poleznogo",
+    "published_at": "2026-12-13T03:45:00Z",
+    "fetched_at": "2026-12-15T00:41:24.893Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 200,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Двое за раз. Врач Мартиросова перечислила риски многоплодной беременности",
+    "url": "https://aif.ru/health/life/dvoe-za-raz-vrach-martirosova-perechislila-riski-mnogoplodnoy-beremennosti",
+    "published_at": "2026-12-13T02:45:00Z",
+    "fetched_at": "2026-12-15T00:41:24.898Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 201,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "День Андрея Первозванного. Что можно и что нельзя делать 13 декабря 2026 г.",
+    "url": "https://aif.ru/health/den-andreya-pervozvannogo-chto-mozhno-i-chto-nelzya-delat-13-dekabrya-2026-g",
+    "published_at": "2026-12-12T10:44:46Z",
+    "fetched_at": "2026-12-15T00:41:24.901Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 202,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Бесят мелочи? Психолог Романив назвала 5 способов перестать раздражаться",
+    "url": "https://aif.ru/health/psychologic/besyat-melochi-psiholog-romaniv-nazvala-5-sposobov-perestat-razdrazhatsya",
+    "published_at": "2026-12-12T03:45:00Z",
+    "fetched_at": "2026-12-15T00:41:24.905Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 203,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Известная российская телеведущая рассказала об угрозе потери зрения",
+    "url": "https://www.mk.ru/social/2026/12/15/izvestnaya-rossiyskaya-televedushhaya-rasskazala-ob-ugroze-poteri-zreniya.html",
+    "published_at": "2026-12-15T00:48:20Z",
+    "fetched_at": "2026-12-15T00:56:30.691Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 204,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Кремль: лимит на зарубежный интернет-трафик должен быть аргументирован",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420923-limit-argumentirovan",
+    "published_at": "2026-12-15T09:57:54Z",
+    "fetched_at": "2026-12-15T13:30:28.219Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 205,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Компания владельца Alibaba была заказчиком чипов Nvidia",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420896-alibaba-nvidia",
+    "published_at": "2026-12-15T09:27:33Z",
+    "fetched_at": "2026-12-15T13:30:28.226Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 206,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "FT: Nvidia предоставила Amazon отсрочку оплаты ИИ-чипов почти на год",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420894-amazon-otsrochku",
+    "published_at": "2026-12-15T09:15:42Z",
+    "fetched_at": "2026-12-15T13:30:28.231Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 207,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Рекламная выручка Rutube по итогам 2026 года увеличится минимум в три раза",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420885-viruchka-rutube",
+    "published_at": "2026-12-15T08:46:39Z",
+    "fetched_at": "2026-12-15T13:30:28.236Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 208,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Клиенты «Т-банка» сообщили о массовом сбое в работе сервисов",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420843-klienti-t-banka-soobschili",
+    "published_at": "2026-12-15T07:29:50Z",
+    "fetched_at": "2026-12-15T13:30:28.241Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 209,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "В РФ представили новую платформу человекоподобного робота с локализацией в 81%",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/15/1420833-v-rf-predstavil",
+    "published_at": "2026-12-15T07:00:11Z",
+    "fetched_at": "2026-12-15T13:30:28.245Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 210,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "У ChatGPT появится функция голосового управления компьютером",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420790-chatgpt-funktsiya",
+    "published_at": "2026-12-14T21:01:29Z",
+    "fetched_at": "2026-12-15T13:30:28.252Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 211,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Teens удален из App Store",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420778-teens-udalen",
+    "published_at": "2026-12-14T19:27:30Z",
+    "fetched_at": "2026-12-15T13:30:28.258Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 212,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Новое приложение Max для iPhone скачали 8 млн раз за несколько часов",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420750-novoe-prilozhenie-max",
+    "published_at": "2026-12-14T18:06:00Z",
+    "fetched_at": "2026-12-15T13:30:28.261Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 213,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Роскомнадзор опроверг информацию об аннулировании регистрации Telegram-каналов",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420687-roskomnadzor-oproverg",
+    "published_at": "2026-12-14T14:26:13Z",
+    "fetched_at": "2026-12-15T13:30:28.266Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 214,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "GPT-6.3 Astra почти догнала Claude Fable 5.2, оказавшись вчетверо дешевле",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420670-astra-dognala-claude",
+    "published_at": "2026-12-14T13:36:37Z",
+    "fetched_at": "2026-12-15T13:30:28.271Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 215,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Кадровые перестановки и сурок: что интересовало читателей «Ведомостей» в Telegram",
+    "url": "https://www.vedomosti.ru/technology/articles/2026/12/14/1420622-chto-interesovalo-chitatelei-v-telegram",
+    "published_at": "2026-12-14T12:15:07Z",
+    "fetched_at": "2026-12-15T13:30:28.276Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 216,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "В Минцифры объяснили планы ограничить зарубежный интернет-трафик",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420603-zarubezhnii-internet-trafik",
+    "published_at": "2026-12-14T10:55:32Z",
+    "fetched_at": "2026-12-15T13:30:28.281Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 217,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "SpaceX запустила ракету Falcon 9 в военных целях",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420554-falcon-9",
+    "published_at": "2026-12-14T09:13:10Z",
+    "fetched_at": "2026-12-15T13:30:28.285Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 218,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Глава Anthropic указал на низкий риск уничтожения человечества ИИ",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420557-nizkii-risk",
+    "published_at": "2026-12-14T08:57:56Z",
+    "fetched_at": "2026-12-15T13:30:28.290Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 219,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Пользователи сообщили о массовых сбоях в работе сервисов Meta",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420548-polzovateli-soobschili",
+    "published_at": "2026-12-14T08:54:23Z",
+    "fetched_at": "2026-12-15T13:30:28.293Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 220,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "ВТБ: почти половина опрошенных пользователей применяют ИИ для поиска скидок",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420527-poiska-skidok",
+    "published_at": "2026-12-14T08:10:29Z",
+    "fetched_at": "2026-12-15T13:30:28.298Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 221,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Операторы «большой четверки» договорились с Samsung о поддержке сетей 5G",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420521-operatori-bolshoi-chetverki",
+    "published_at": "2026-12-14T07:46:58Z",
+    "fetched_at": "2026-12-15T13:30:28.303Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 222,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "ИКИ РАН: на Солнце произошел выброс крупного протуберанца",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420515-iki-ran-na-solntse-proizoshel",
+    "published_at": "2026-12-14T07:24:19Z",
+    "fetched_at": "2026-12-15T13:30:28.308Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 223,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "ФАС запретит рекламу в Telegram и YouTube с 1 января 2027 года",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420513-fas-zapretit",
+    "published_at": "2026-12-14T07:14:08Z",
+    "fetched_at": "2026-12-15T13:30:28.312Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 224,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "IATA: запуски SpaceX могут привести к сбоям в аэропортах",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420489-iata-zapuski-spacex",
+    "published_at": "2026-12-14T05:30:12Z",
+    "fetched_at": "2026-12-15T13:30:28.316Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 225,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Минцифры может получить право ограничивать зарубежный интернет-трафик абонентов",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/14/1420484-mintsifri-predlozhilo",
+    "published_at": "2026-12-14T04:30:00Z",
+    "fetched_at": "2026-12-15T13:30:28.321Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 226,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Астрофизик Язев: в 2027 году ожидается пять затмений",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/13/1420376-astrofizik-yazev",
+    "published_at": "2026-12-13T07:02:20Z",
+    "fetched_at": "2026-12-15T13:30:28.326Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 227,
+  "fields": {
+    "source": 1,
+    "category": 1,
+    "title": "Глава Anthropic призвал объединить все ИИ-компании в единую структуру",
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/12/1420332-glava-anthropic-prizval",
+    "published_at": "2026-12-12T14:54:41Z",
+    "fetched_at": "2026-12-15T13:30:28.332Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 228,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как ИИ сдвигает границы ответственности в команде",
+    "url": "https://habr.com/ru/companies/ru_mts/articles/1114218/?utm_campaign=1114218&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T12:13:20Z",
+    "fetched_at": "2026-12-15T13:30:28.824Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 229,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Тестировщик пишет под iOS, iOS-разработчик — под Android. Что теперь делать с глубокой экспертизой",
+    "url": "https://habr.com/ru/companies/garage8/articles/1120354/?utm_campaign=1120354&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T12:09:57Z",
+    "fetched_at": "2026-12-15T13:30:28.830Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 230,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Обучаем с нуля русскоязычную языковую MoE-модель 0.5B с современной гибридной архитектурой MTP на железе за 50k. Часть 2",
+    "url": "https://habr.com/ru/articles/1118176/?utm_campaign=1118176&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T11:56:35Z",
+    "fetched_at": "2026-12-15T13:30:28.835Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 231,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как обойти блокировку Claude в России",
+    "url": "https://habr.com/ru/articles/1120338/?utm_campaign=1120338&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T11:39:35Z",
+    "fetched_at": "2026-12-15T13:30:28.840Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 232,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Куда делись директора по телефонизации? И куда денутся директора по цифровизации?",
+    "url": "https://habr.com/ru/articles/1120330/?utm_campaign=1120330&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T11:19:42Z",
+    "fetched_at": "2026-12-15T13:30:28.844Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 233,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как я продолжил пользоваться Claude после блокировки: мой опыт работы через API-посредника",
+    "url": "https://habr.com/ru/companies/x-com/articles/1120308/?utm_campaign=1120308&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T10:52:49Z",
+    "fetched_at": "2026-12-15T13:30:28.849Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 234,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные камни разработки",
+    "url": "https://habr.com/ru/articles/1120304/?utm_campaign=1120304&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T10:47:27Z",
+    "fetched_at": "2026-12-15T13:30:28.854Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 235,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Где все приложения, написанные ИИ?",
+    "url": "https://habr.com/ru/articles/1120296/?utm_campaign=1120296&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T10:31:43Z",
+    "fetched_at": "2026-12-15T13:30:28.859Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 236,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как мы автоматизировали проверку исправления уязвимостей с помощью AI-ретестера",
+    "url": "https://habr.com/ru/companies/beeline_tech/articles/1120292/?utm_campaign=1120292&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T10:27:22Z",
+    "fetched_at": "2026-12-15T13:30:28.864Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 237,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "[Перевод] Нужны ли в математике авторы?",
+    "url": "https://habr.com/ru/articles/1120092/?utm_campaign=1120092&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T10:15:10Z",
+    "fetched_at": "2026-12-15T13:30:28.868Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 238,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Внутренняя модель доказала гипотезу Била",
+    "url": "https://habr.com/ru/companies/bothub/articles/1120272/?utm_campaign=1120272&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:55:25Z",
+    "fetched_at": "2026-12-15T13:30:28.873Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 239,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Почему RAG с Recall@5 = 100% всё равно ошибается: эксперимент на 1080 проверках",
+    "url": "https://habr.com/ru/articles/1120270/?utm_campaign=1120270&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:50:13Z",
+    "fetched_at": "2026-12-15T13:30:28.878Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 240,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Morphism AI, часть третья: 92% виджетов переносит конвейер, а включать зеленый свет все равно пока рано",
+    "url": "https://habr.com/ru/companies/glowbyte/articles/1120264/?utm_campaign=1120264&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:37:12Z",
+    "fetched_at": "2026-12-15T13:30:28.883Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 241,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "AGI пришёл с задержкой",
+    "url": "https://habr.com/ru/articles/1120258/?utm_campaign=1120258&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:35:55Z",
+    "fetched_at": "2026-12-15T13:30:28.887Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 242,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Микула кричит «Мать Сыр Земля». Как у меня озвучка героев ошибалась в ударениях и кто в этом виноват",
+    "url": "https://habr.com/ru/articles/1120254/?utm_campaign=1120254&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:28:54Z",
+    "fetched_at": "2026-12-15T13:30:28.891Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 243,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как научить беспилотник смотреть по сторонам: разрабатываем компактный оптический детектор друзей в небе",
+    "url": "https://habr.com/ru/articles/1119166/?utm_campaign=1119166&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T09:12:21Z",
+    "fetched_at": "2026-12-15T13:30:28.895Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 244,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Вектор — это не стрелочка, или Как я потерял документ, скопировав его сто раз | Лучший курс по глубокому обучению #2",
+    "url": "https://habr.com/ru/articles/1120238/?utm_campaign=1120238&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T08:58:06Z",
+    "fetched_at": "2026-12-15T13:30:28.900Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 245,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "LLM генерирует гипотезы по диалектической модели. Реализация на n8n",
+    "url": "https://habr.com/ru/companies/bothub/articles/1120102/?utm_campaign=1120102&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T08:46:10Z",
+    "fetched_at": "2026-12-15T13:30:28.904Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 246,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Заново собираю «Луноход-1» с DeepSeek 1214. Теперь узнаёте?",
+    "url": "https://habr.com/ru/articles/1120228/?utm_campaign=1120228&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T08:41:44Z",
+    "fetched_at": "2026-12-15T13:30:28.909Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 247,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "ИИ-агенты в багбаунти: Claude Code, Codex и Gemini CLI",
+    "url": "https://habr.com/ru/companies/pt/articles/1115712/?utm_campaign=1115712&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T08:30:17Z",
+    "fetched_at": "2026-12-15T13:30:28.913Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 248,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Viridian-8B: современная архитектура локальных LLM-моделей",
+    "url": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_campaign=1112484&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:55:17Z",
+    "fetched_at": "2026-12-15T13:30:28.918Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 249,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Полгода я работал на OpenClaw, но из-за его проблем перешел на Hermes: работать стало приятнее",
+    "url": "https://habr.com/ru/articles/1119606/?utm_campaign=1119606&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:48:13Z",
+    "fetched_at": "2026-12-15T13:30:28.922Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 250,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Петля самоулучшения: почему рекурсия стала главным драйвером эволюции ИИ",
+    "url": "https://habr.com/ru/companies/bothub/articles/1120204/?utm_campaign=1120204&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:43:36Z",
+    "fetched_at": "2026-12-15T13:30:28.928Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 251,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "ИИ ускорил аналитику в 10–20 раз, но стратегические решения опять тормозит человек. Разбираемся, что идет не так",
+    "url": "https://habr.com/ru/companies/ru_mts/articles/1106992/?utm_campaign=1106992&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:31:11Z",
+    "fetched_at": "2026-12-15T13:30:28.932Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 252,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Не неделимый, Или Почему задачи тысячелетия, которые решил ИИ — это бессмысленная ерунда",
+    "url": "https://habr.com/ru/articles/1120194/?utm_campaign=1120194&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:31:03Z",
+    "fetched_at": "2026-12-15T13:30:28.936Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 253,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как я подключил DeepSeek к 1С через OpenCode и оплатил API",
+    "url": "https://habr.com/ru/companies/infostart/articles/1120126/?utm_campaign=1120126&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:13:10Z",
+    "fetched_at": "2026-12-15T13:30:28.940Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 254,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Яндекс, не пинь! Или «разрешаю писать всех в этой комнате»",
+    "url": "https://habr.com/ru/articles/1120142/?utm_campaign=1120142&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:07:09Z",
+    "fetched_at": "2026-12-15T13:30:28.944Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 255,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Помогает ли роль в промпте писать лучше: проверяем на редакторской задаче",
+    "url": "https://habr.com/ru/companies/bothub/articles/1120038/?utm_campaign=1120038&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:01:08Z",
+    "fetched_at": "2026-12-15T13:30:28.948Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 256,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Открываем BrowseComp-RU — новый бенчмарк для оценки поисковых агентов",
+    "url": "https://habr.com/ru/companies/yandex/articles/1119812/?utm_campaign=1119812&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T07:00:46Z",
+    "fetched_at": "2026-12-15T13:30:28.953Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 257,
+  "fields": {
+    "source": 2,
+    "category": 2,
+    "title": "Как ИИ шатает криптографию",
+    "url": "https://habr.com/ru/companies/bothub/articles/1119570/?utm_campaign=1119570&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-15T06:36:31Z",
+    "fetched_at": "2026-12-15T13:30:28.957Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 258,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Азиатская страна первой в мире запустила ИИ-сервис для граждан",
+    "url": "https://www.mk.ru/science/2026/12/15/aziatskaya-strana-pervoy-v-mire-zapustila-ii-servis-dlya-grazhdan.html",
+    "published_at": "2026-12-15T13:25:56Z",
+    "fetched_at": "2026-12-15T13:30:29.278Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 259,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Расшифрован состав лунной металлизированной «завесы», которая мешает определять состав минералов",
+    "url": "https://www.mk.ru/science/2026/12/15/rasshifrovan-sostav-lunnoy-metallizirovannoy-zavesy-kotoraya-meshaet-opredelyat-sostav-mineralov.html",
+    "published_at": "2026-12-15T13:07:12Z",
+    "fetched_at": "2026-12-15T13:30:29.287Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 260,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные раскрыли роль белка в запоминании неприятных событий у мушек",
+    "url": "https://www.mk.ru/science/2026/12/15/uchyonye-raskryli-rol-belka-v-zapominanii-nepriyatnykh-sobytiy-u-mushek.html",
+    "published_at": "2026-12-15T13:03:57Z",
+    "fetched_at": "2026-12-15T13:30:29.291Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 261,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили необычное свойство диких рыб",
+    "url": "https://www.mk.ru/science/2026/12/15/uchyonye-vyyasnili-neobychnoe-svoystvo-dikikh-ryb.html",
+    "published_at": "2026-12-15T12:27:01Z",
+    "fetched_at": "2026-12-15T13:30:29.296Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 262,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Сомнолог предупредил о вреде громких сигналов будильника",
+    "url": "https://www.mk.ru/science/2026/12/15/somnolog-predupredil-o-vrede-gromkikh-signalov-budilnika.html",
+    "published_at": "2026-12-15T12:14:29Z",
+    "fetched_at": "2026-12-15T13:30:29.300Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 263,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Ученые определили стадию вспышечной активности на Солнце",
+    "url": "https://www.mk.ru/science/2026/12/15/uchenye-opredelili-stadiyu-vspyshechnoy-aktivnosti-na-solnce.html",
+    "published_at": "2026-12-15T10:56:27Z",
+    "fetched_at": "2026-12-15T13:30:29.305Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 264,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, как предки человека меняли рацион миллионы лет назад",
+    "url": "https://www.mk.ru/science/2026/12/15/uchyonye-vyyasnili-kak-predki-cheloveka-menyali-racion-milliony-let-nazad.html",
+    "published_at": "2026-12-15T05:03:17Z",
+    "fetched_at": "2026-12-15T13:30:29.309Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 265,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные разработали способ получать водород из отходов ПЭТ",
+    "url": "https://www.mk.ru/science/2026/12/15/uchyonye-razrabotali-sposob-poluchat-vodorod-iz-otkhodov-pet.html",
+    "published_at": "2026-12-15T04:03:57Z",
+    "fetched_at": "2026-12-15T13:30:29.314Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 266,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные впервые обнаружили метанимин в атмосфере спутника Сатурна",
+    "url": "https://www.mk.ru/science/2026/12/15/uchyonye-vpervye-obnaruzhili-metanimin-v-atmosfere-sputnika-saturna.html",
+    "published_at": "2026-12-15T03:24:53Z",
+    "fetched_at": "2026-12-15T13:30:29.318Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 267,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Хищный динозавр с лапами тираннозавра удивил палеонтологов по одной причине",
+    "url": "https://www.mk.ru/science/2026/12/15/khishhnyy-dinozavr-s-lapami-tirannozavra-udivil-paleontologov-po-odnoy-prichine.html",
+    "published_at": "2026-12-15T03:17:57Z",
+    "fetched_at": "2026-12-15T13:30:29.322Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 268,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные создали устройство для борьбы с метастазами и рецидивами рака",
+    "url": "https://www.mk.ru/social/2026/12/15/uchyonye-sozdali-ustroystvo-dlya-borby-s-metastazami-i-recidivami-rakami.html",
+    "published_at": "2026-12-15T03:05:53Z",
+    "fetched_at": "2026-12-15T13:30:29.327Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 269,
+  "fields": {
+    "source": 3,
+    "category": 3,
+    "title": "Учёные выяснили, как популярное масло может угрожать здоровью",
+    "url": "https://www.mk.ru/social/2026/12/15/uchyonye-vyyasnili-kak-populyarnoe-maslo-mozhet-ugrozhat-zdorovyu.html",
+    "published_at": "2026-12-15T01:52:29Z",
+    "fetched_at": "2026-12-15T13:30:29.332Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 270,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Правительство ввело частичный запрет на экспорт газомоторного топлива",
+    "url": "https://www.vedomosti.ru/business/articles/2026/12/15/1420988-eksport-gazomotornogo-topliva",
+    "published_at": "2026-12-15T12:45:51Z",
+    "fetched_at": "2026-12-15T13:30:29.755Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 271,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "ВЦИОМ назвал общественно полезные компании по мнению россиян",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420984-poleznie-kompanii",
+    "published_at": "2026-12-15T12:41:58Z",
+    "fetched_at": "2026-12-15T13:30:29.762Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 272,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Бывший глава «Яндекс лавки» Вадим Петров возглавил 2ГИС",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420977-glava-yandeks-lavki",
+    "published_at": "2026-12-15T12:14:04Z",
+    "fetched_at": "2026-12-15T13:30:29.767Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 273,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Новак: Россия получила более 40 трлн рублей благодаря сделке ОПЕК+",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420955-sdelke-opek",
+    "published_at": "2026-12-15T11:13:50Z",
+    "fetched_at": "2026-12-15T13:30:29.771Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 274,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Wildberries в тестовом режиме запустил сервис по поиску сотрудников для ПВЗ",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420937-poisku-sotrudnikov",
+    "published_at": "2026-12-15T10:39:11Z",
+    "fetched_at": "2026-12-15T13:30:29.776Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 275,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "FT: взрыв на заводе в Сербии усугубил дефицит боеприпасов в Европе",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420881-ft-vzriv-na-zavode",
+    "published_at": "2026-12-15T08:35:46Z",
+    "fetched_at": "2026-12-15T13:30:29.780Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 276,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Рост промышленного производства в Китае замедлился до 4,6%",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420864-promishlennogo-proizvodstva-kitae",
+    "published_at": "2026-12-15T08:24:05Z",
+    "fetched_at": "2026-12-15T13:30:29.785Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 277,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "РЖД ввели скидки на перевозку грузов по МТК «Север – Юг»",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420857-skidki-na-perevozku",
+    "published_at": "2026-12-15T08:16:36Z",
+    "fetched_at": "2026-12-15T13:30:29.790Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 278,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Таиланд рассмотрит введение сбора в $13 с иностранных туристов",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420853-tailand-rassmotrit-vvedenie",
+    "published_at": "2026-12-15T07:53:05Z",
+    "fetched_at": "2026-12-15T13:30:29.793Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 279,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "В московских аэропортах задержали 10 рейсов более чем на два часа",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420848-moskovskih-aeroportah",
+    "published_at": "2026-12-15T07:35:39Z",
+    "fetched_at": "2026-12-15T13:30:29.798Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 280,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Reuters: взрыв на заводе в Сербии может привести к дефициту тротила в Европе",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420835-defitsitu-trotila",
+    "published_at": "2026-12-15T07:19:31Z",
+    "fetched_at": "2026-12-15T13:30:29.802Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 281,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "«Сбер» протестировал заправку автомобиля на АЗС по госномеру",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420834-sber-protestiroval-zapravku",
+    "published_at": "2026-12-15T07:01:10Z",
+    "fetched_at": "2026-12-15T13:30:29.808Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 282,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Число покупок в секонд-хендах в январе – ноябре выросло на 11%",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420830-chislo-pokupok-v-sekond-hendah",
+    "published_at": "2026-12-15T06:41:54Z",
+    "fetched_at": "2026-12-15T13:30:29.812Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 283,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Продажи французского коньяка в России выросли на 7,1%",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420827-prodazhi-frantsuzskogo-konyaka",
+    "published_at": "2026-12-15T06:27:45Z",
+    "fetched_at": "2026-12-15T13:30:29.816Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 284,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Кабмин запретил экспорт сжиженных углеводородных газов для непроизводителей",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420822-kabmin-zapretil",
+    "published_at": "2026-12-15T06:11:00Z",
+    "fetched_at": "2026-12-15T13:30:29.820Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 285,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Власти обсуждают идею платного проезда грузовиков по трассам в регионах",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420819-gossovete-podderzhali-ideyu-platnogo",
+    "published_at": "2026-12-15T05:51:54Z",
+    "fetched_at": "2026-12-15T13:30:29.824Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 286,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Переход НПФ на МСФО 17 улучшил их финансовые результаты",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420812-perehod-npf-na-msfo",
+    "published_at": "2026-12-15T04:50:16Z",
+    "fetched_at": "2026-12-15T13:30:29.829Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 287,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Баффетт оставил жене и трем детям $160 млн",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1420806-baffet-ostavil-zhene",
+    "published_at": "2026-12-15T03:49:05Z",
+    "fetched_at": "2026-12-15T13:30:29.832Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 288,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "У Калуги появился ещё один современный спортклуб",
+    "url": "https://www.mkkaluga.ru/sport/2026/12/15/u-kalugi-poyavilsya-eshhyo-odin-sovremennyy-sportklub.html",
+    "published_at": "2026-12-15T13:22:15Z",
+    "fetched_at": "2026-12-15T13:30:30.173Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 289,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В последнем домашнем матче года «Горький» примет «Локомотив»",
+    "url": "https://nn.mk.ru/sport/2026/12/15/v-poslednem-domashnem-matche-goda-gorkiy-primet-lokomotiv.html",
+    "published_at": "2026-12-15T13:20:20Z",
+    "fetched_at": "2026-12-15T13:30:30.181Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 290,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Место силы Марата Сафина",
+    "url": "https://www.mk.ru/sport/2026/12/15/mesto-sily-marata-safina.html",
+    "published_at": "2026-12-15T13:05:58Z",
+    "fetched_at": "2026-12-15T13:30:30.185Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 291,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "МОК может лишить Францию Игр-2030 из-за россиян, считает олимпийский чемпион Васильев",
+    "url": "https://www.mk.ru/sport/2026/12/15/mok-mozhet-lishit-franciyu-igr-2030-iz-za-rossiyan-schitaet-olimpiyskiy-chempion-vasilev.html",
+    "published_at": "2026-12-15T12:47:49Z",
+    "fetched_at": "2026-12-15T13:30:30.189Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 292,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Бои на взлетной палубе: UFC нацелился на легендарный авианосец",
+    "url": "https://www.mk.ru/sport/2026/12/15/boi-na-vzletnoy-palube-ufc-nacelilsya-na-legendarnyy-avianosec.html",
+    "published_at": "2026-12-15T12:24:40Z",
+    "fetched_at": "2026-12-15T13:30:30.194Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 293,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Лапорта сообщил об отказе «Барселоны» продать «ПСЖ» Ямаля за 250 млн евро",
+    "url": "https://samara.mk.ru/sport/2026/12/15/laporta-soobshhil-ob-otkaze-barselony-prodat-pszh-yamalya-za-250-mln-evro.html",
+    "published_at": "2026-12-15T12:11:48Z",
+    "fetched_at": "2026-12-15T13:30:30.199Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 294,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Пскове стартует хоккейный турнир «Кубок Пскова», посвященный 80-летию отечественного спорта",
+    "url": "https://www.mk-pskov.ru/sport/2026/12/15/v-pskove-startuet-khokkeynyy-turnir-kubok-pskova-posvyashhennyy-80-letiyu-otechestvennogo-sporta.html",
+    "published_at": "2026-12-15T11:44:24Z",
+    "fetched_at": "2026-12-15T13:30:30.204Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 295,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Тулячка завоевала золото на фестивале единоборств в Москве",
+    "url": "https://tula.mk.ru/sport/2026/12/15/tulyachka-zavoevala-zoloto-na-festivale-edinoborstv-v-moskve.html",
+    "published_at": "2026-12-15T11:30:52Z",
+    "fetched_at": "2026-12-15T13:30:30.208Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 296,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Институт инженерной физики отметили наградами по итогам XXV Спартакиады трудящихся Городского округа Серпухов",
+    "url": "https://serp.mk.ru/sport/2026/12/15/institut-inzhenernoy-fiziki-otmetili-nagradami-po-itogam-xxv-spartakiady-trudyashhikhsya-gorodskogo-okruga-serpukhov.html",
+    "published_at": "2026-12-15T11:30:28Z",
+    "fetched_at": "2026-12-15T13:30:30.212Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 297,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Волейболист из Обнинска пробился в четвертьфинал Мировой серии",
+    "url": "https://www.mkkaluga.ru/sport/2026/12/15/voleybolist-iz-obninska-probilsya-v-chetvertfinal-mirovoy-serii.html",
+    "published_at": "2026-12-15T11:30:22Z",
+    "fetched_at": "2026-12-15T13:30:30.217Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 298,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "«Торпедо» примет «Ладу» в первом матче после паузы",
+    "url": "https://nn.mk.ru/sport/2026/12/15/torpedo-primet-ladu-v-pervom-matche-posle-pauzy.html",
+    "published_at": "2026-12-15T11:16:25Z",
+    "fetched_at": "2026-12-15T13:30:30.221Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 299,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Арина Мариничева вошла в историю фигурного катания Карелии",
+    "url": "https://karel.mk.ru/sport/2026/12/15/arina-marinicheva-voshla-v-istoriyu-figurnogo-kataniya-karelii.html",
+    "published_at": "2026-12-15T11:05:49Z",
+    "fetched_at": "2026-12-15T13:30:30.226Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 300,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Для кировчан подготовили 11 лыжных трасс во всех районах города",
+    "url": "https://www.mk-kirov.ru/sport/2026/12/15/dlya-kirovchan-podgotovili-11-lyzhnykh-trass-vo-vsekh-rayonakh-goroda.html",
+    "published_at": "2026-12-15T11:03:29Z",
+    "fetched_at": "2026-12-15T13:30:30.230Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 301,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Тюменской области завершился Кубок по функциональному многоборью",
+    "url": "https://tumen.mk.ru/sport/2026/12/15/v-tyumenskoy-oblasti-zavershilsya-kubok-po-funkcionalnomu-mnogoboryu.html",
+    "published_at": "2026-12-15T10:50:40Z",
+    "fetched_at": "2026-12-15T13:30:30.235Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 302,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Биатлонисту из Чувашии Антону Петрову присвоили звание мастера спорта России",
+    "url": "https://cheb.mk.ru/sport/2026/12/15/biatlonistu-iz-chuvashii-antonu-petrovu-prisvoili-zvanie-mastera-sporta-rossii.html",
+    "published_at": "2026-12-15T10:43:18Z",
+    "fetched_at": "2026-12-15T13:30:30.239Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 303,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Пензенская «Юность» дважды разгромила «Надежду-2» в Высшей лиге",
+    "url": "https://www.mkpenza.ru/sport/2026/12/15/penzenskaya-yunost-dvazhdy-razgromila-nadezhdu-2-v-vysshey-lige.html",
+    "published_at": "2026-12-15T10:42:50Z",
+    "fetched_at": "2026-12-15T13:30:30.243Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 304,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Вологодская лыжница Алина Пеклецова пришла 13-ой на Кубке мира",
+    "url": "https://vologda.mk.ru/sport/2026/12/15/vologodskaya-lyzhnica-alina-peklecova-prishla-13-oy-na-kubke-mira.html",
+    "published_at": "2026-12-15T10:23:50Z",
+    "fetched_at": "2026-12-15T13:30:30.248Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 305,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Уфа примет третий этап Кубка России по биатлону",
+    "url": "https://ufa.mk.ru/sport/2026/12/15/ufa-primet-tretiy-etap-kubka-rossii-po-biatlonu.html",
+    "published_at": "2026-12-15T10:16:55Z",
+    "fetched_at": "2026-12-15T13:30:30.254Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 306,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Челябинск начинают съезжаться участники Чемпионата России по фигурному катанию",
+    "url": "https://chel.mk.ru/sport/2026/12/15/v-chelyabinsk-nachinayut-sezzhatsya-uchastniki-chempionata-rossii-po-figurnomu-kataniyu.html",
+    "published_at": "2026-12-15T10:13:22Z",
+    "fetched_at": "2026-12-15T13:30:30.258Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 307,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В шахматной школе Мелитополя прошло мероприятие для юных жителей",
+    "url": "https://www.mk-zap.ru/sport/2026/12/15/v-shakhmatnoy-shkole-melitopolya-proshlo-meropriyatie-dlya-yunykh-zhiteley.html",
+    "published_at": "2026-12-15T09:45:38Z",
+    "fetched_at": "2026-12-15T13:30:30.262Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 308,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Костомукше состоялось торжественное открытие первого этапа XV юбилейного сезона межрегиональных соревнований по биатлону «Кубок Анны Богалий»",
+    "url": "https://karel.mk.ru/sport/2026/12/15/v-kostomukshe-sostoyalos-torzhestvennoe-otkrytie-pervogo-etapa-xv-yubileynogo-sezona-mezhregionalnykh-sorevnovaniy-po-biatlonu-kubok-anny-bogaliy.html",
+    "published_at": "2026-12-15T09:39:57Z",
+    "fetched_at": "2026-12-15T13:30:30.266Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 309,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Новом Уренгое подвели итоги «Кубка Ушакова» по мотоспорту",
+    "url": "https://www.mk-yamal.ru/sport/2026/12/15/v-novom-urengoe-podveli-itogi-kubka-ushakova-po-motosportu.html",
+    "published_at": "2026-12-15T09:39:32Z",
+    "fetched_at": "2026-12-15T13:30:30.269Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 310,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Бокс, бочча и большие победы: кто стал лучшим в спортивном Сочи",
+    "url": "https://sochi.mk.ru/sport/2026/12/15/boks-bochcha-i-bolshie-pobedy-kto-stal-luchshim-v-sportivnom-sochi.html",
+    "published_at": "2026-12-15T09:34:11Z",
+    "fetched_at": "2026-12-15T13:30:30.274Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 311,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Курские каратисты завоевали восемь наград в Москве",
+    "url": "https://chr.mk.ru/sport/2026/12/15/kurskie-karatisty-zavoevali-vosem-nagrad-v-moskve.html",
+    "published_at": "2026-12-15T09:20:31Z",
+    "fetched_at": "2026-12-15T13:30:30.279Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 312,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "В Дагестане торжественно встретили чемпиона мира по боксу по версии WBA Атаева",
+    "url": "https://mkala.mk.ru/sport/2026/12/15/v-dagestane-torzhestvenno-vstretili-chempiona-mira-po-boksu-po-versii-wba-ataeva.html",
+    "published_at": "2026-12-15T09:17:00Z",
+    "fetched_at": "2026-12-15T13:30:30.283Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 313,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Новоуренгойский фигурист взял серебро на всероссийских соревнованиях",
+    "url": "https://www.mk-yamal.ru/sport/2026/12/15/novourengoyskiy-figurist-vzyal-serebro-na-vserossiyskikh-sorevnovaniyakh.html",
+    "published_at": "2026-12-15T09:08:05Z",
+    "fetched_at": "2026-12-15T13:30:30.288Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 314,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Стало известно, с кем сыграет весной 2027 года сборная России по футболу",
+    "url": "https://www.mk.ru/sport/2026/12/15/stalo-izvestno-s-kem-sygraet-vesnoy-2027-goda-sbornaya-rossii-po-futbolu.html",
+    "published_at": "2026-12-15T09:06:11Z",
+    "fetched_at": "2026-12-15T13:30:30.292Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 315,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Серпуховские теннисистки завоевали бронзовые медали",
+    "url": "https://serp.mk.ru/sport/2026/12/15/serpukhovskie-tennisistki-zavoevali-bronzovye-medali.html",
+    "published_at": "2026-12-15T09:00:55Z",
+    "fetched_at": "2026-12-15T13:30:30.296Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 316,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Каратист из Заречного Александр Сисин стал бронзовым призёром Кубка России",
+    "url": "https://www.mkpenza.ru/sport/2026/12/15/karatist-iz-zarechnogo-aleksandr-sisin-stal-bronzovym-prizyorom-kubka-rossii.html",
+    "published_at": "2026-12-15T08:53:23Z",
+    "fetched_at": "2026-12-15T13:30:30.300Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 317,
+  "fields": {
+    "source": 5,
+    "category": 5,
+    "title": "Евро-2028 по футболу: где и когда пройдет, жеребьевка и почему не участвует Россия",
+    "url": "https://www.mk.ru/sport/2026/12/15/evro-2028-po-futbolu-gde-i-kogda-proydet-zherebevka-i-pochemu-ne-uchastvuet-rossiya.html",
+    "published_at": "2026-12-15T08:39:02Z",
+    "fetched_at": "2026-12-15T13:30:30.305Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 318,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Куда девался портфель Гоголя, в котором писатель носил черновики «Мертвых душ»: неожиданное открытие",
+    "url": "https://www.mk.ru/culture/2026/12/15/kuda-devalsya-portfel-gogolya-v-kotorom-pisatel-nosil-chernoviki-mertvykh-dush-neozhidannoe-otkrytie.html",
+    "published_at": "2026-12-15T12:24:18Z",
+    "fetched_at": "2026-12-15T13:30:30.625Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 319,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "В Москве простились с актером Лекаревым",
+    "url": "https://www.mk.ru/culture/2026/12/15/v-moskve-prostilis-s-akterom-lekarevym.html",
+    "published_at": "2026-12-15T11:33:14Z",
+    "fetched_at": "2026-12-15T13:30:30.629Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 320,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "Зрители выбрали лучших артистов, спектакли, театры",
+    "url": "https://www.mk.ru/culture/2026/12/15/zriteli-vybrali-luchshikh-artistov-spektakli-teatry.html",
+    "published_at": "2026-12-15T08:40:56Z",
+    "fetched_at": "2026-12-15T13:30:30.634Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 321,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Делайте замены. Диетолог назвал простые способы набрать свою норму белка",
+    "url": "https://aif.ru/health/food/delayte_zameny",
+    "published_at": "2026-12-15T10:14:00Z",
+    "fetched_at": "2026-12-15T13:30:30.974Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 322,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Есть можно! Ученые выяснили, какие вредные продукты не повредят здоровью",
+    "url": "https://aif.ru/health/food/est-mozhno-uchenye-vyyasnili-kakie-vrednye-produkty-ne-povredyat-zdorovyu",
+    "published_at": "2026-12-15T10:12:00Z",
+    "fetched_at": "2026-12-15T13:30:30.980Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 323,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "День Ивана Молчальника. Что можно и что нельзя делать 16 декабря 2026 года",
+    "url": "https://aif.ru/health/den-ivana-molchalnika-chto-mozhno-i-chto-nelzya-delat-16-dekabrya-2026-goda",
+    "published_at": "2026-12-15T10:05:43Z",
+    "fetched_at": "2026-12-15T13:30:30.985Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 324,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Всё сложнее, чем кажется. Какие мифы о диабете и ожирении наука опровергла",
+    "url": "https://aif.ru/health/life/vsyo-slozhnee-chem-kazhetsya-kakie-mify-o-diabete-i-ozhirenii-nauka-oprovergla",
+    "published_at": "2026-12-15T06:41:07Z",
+    "fetched_at": "2026-12-15T13:30:30.989Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 325,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Забота лечит. Что делать, если заметили первые признаки деменции у близкого",
+    "url": "https://aif.ru/health/life/zabota-lechit-chto-delat-esli-zametili-pervye-priznaki-demencii-u-blizkogo",
+    "published_at": "2026-12-15T06:28:59Z",
+    "fetched_at": "2026-12-15T13:30:30.994Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 326,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Будут ли магнитные бури сегодня, 15 декабря 2026 года?",
+    "url": "https://aif.ru/health/life/budut-li-magnitnye-buri-segodnya-15-dekabrya-2026-goda",
+    "published_at": "2026-12-15T05:12:59Z",
+    "fetched_at": "2026-12-15T13:30:30.998Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 327,
+  "fields": {
+    "source": 7,
+    "category": 7,
+    "title": "Потратьте на это всего 2 минуты в день. И риск деменции упадет на 28%",
+    "url": "https://aif.ru/health/life/potratte-na-eto-vsego-2-minuty-v-den-i-risk-demencii-upadet-na-28",
+    "published_at": "2026-12-15T02:35:00Z",
+    "fetched_at": "2026-12-15T13:30:31.002Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 328,
+  "fields": {
+    "source": 4,
+    "category": 4,
+    "title": "Х5: продажи новогодних салатов выросли уже в ноябре",
+    "url": "https://www.vedomosti.ru/business/news/2026/12/15/1421004-prodazhi-novogodnih-salatov",
+    "published_at": "2026-12-15T13:29:17Z",
+    "fetched_at": "2026-12-15T13:32:03.202Z"
+  }
+},
+{
+  "model": "news.newsarticle",
+  "pk": 329,
+  "fields": {
+    "source": 6,
+    "category": 6,
+    "title": "От «Роллингов» до «Морального кодекса»: Крису Кимси исполнилось 80",
+    "url": "https://www.mk.ru/culture/2026/12/15/ot-rollingov-do-moralnogo-kodeksa-krisu-kimsi-ispolnilos-80.html",
+    "published_at": "2026-12-15T13:29:20Z",
+    "fetched_at": "2026-12-15T13:32:03.836Z"
+  }
+}
+]

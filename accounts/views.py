@@ -1,14 +1,12 @@
+from django.contrib import messages
 from django.contrib.auth import login
+from django.contrib.auth.decorators import login_required
 from django.db import transaction
 from django.shortcuts import redirect, render
 
-from .forms import RegistrationForm
+from .forms import ProfileForm, RegistrationForm
 from .models import Profile
 
-from django.contrib import messages
-from django.contrib.auth.decorators import login_required
-
-from .forms import ProfileForm
 
 def register_view(request):
     if request.user.is_authenticated:

@@ -29,7 +29,7 @@ class NewsFeedback(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
-        constraints = [
+        constraints = [  # noqa: RUF012
             models.UniqueConstraint(
                 fields=["user", "article"],
                 name="unique_news_feedback",
@@ -66,7 +66,7 @@ class AdaptationEvent(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
-        ordering = ["-created_at", "-id"]
+        ordering = ["-created_at", "-id"]  # noqa: RUF012
 
     def __str__(self):
         return f"{self.user}: {self.old_weight} → {self.new_weight}"

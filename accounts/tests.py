@@ -5,9 +5,10 @@ from django.test import TestCase
 from django.urls import reverse
 from django.utils import timezone
 
+from news.models import Category
+
 from .models import Profile
 
-from news.models import Category
 
 class AccountsTests(TestCase):
 

@@ -8,8 +8,8 @@ class HabitSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Habit
-        fields = ["id", "name", "created_at"]
-        read_only_fields = ["id", "created_at"]
+        fields = ("id", "name", "created_at")
+        read_only_fields = ("id", "created_at")
 
 
 class CompletionSerializer(serializers.Serializer):

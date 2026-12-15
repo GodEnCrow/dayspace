@@ -1,17 +1,16 @@
 from django.db import transaction
 from django.db.models import (
     Case,
-    When,
-    Value,
-    IntegerField,
     F,
+    IntegerField,
     Sum,
+    Value,
+    When,
 )
 
 from news.models import Category, NewsArticle
 
-from .models import NewsFeedback, AdaptationEvent
-
+from .models import AdaptationEvent, NewsFeedback
 
 BASE_WEIGHT = 5
 REACTION_WEIGHT = 2

@@ -2,23 +2,20 @@ from datetime import date, timedelta
 from unittest.mock import patch
 
 import requests
-
 from django.contrib.auth.models import User
+from django.core.cache import cache
 from django.test import TestCase
+from django.urls import reverse
 from django.utils import timezone
 
 from accounts.models import Profile
 from recommendations.services import get_recommended_news
 
-from .models import Category, NewsSource, NewsArticle
+from .models import Category, NewsArticle, NewsSource
 from .services import fetch_source
-
-from django.core.cache import cache
-from django.urls import reverse
-
 from .views import (
-    REFRESH_LOCK_KEY,
     REFRESH_COOLDOWN_KEY,
+    REFRESH_LOCK_KEY,
 )
 
 TEST_RSS = b"""

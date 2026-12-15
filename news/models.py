@@ -11,7 +11,7 @@ class Category(models.Model):
     class Meta:
         verbose_name = "Категория"
         verbose_name_plural = "Категории"
-        ordering = ["id"]
+        ordering = ["id"]  # noqa: RUF012
 
     def __str__(self):
         return self.name
@@ -65,7 +65,7 @@ class NewsArticle(models.Model):
     )
 
     class Meta:
-        ordering = ["-published_at", "-id"]
+        ordering = ["-published_at", "-id"]  # noqa: RUF012
 
     def __str__(self):
         return self.title

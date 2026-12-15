@@ -2,6 +2,7 @@ from urllib.parse import urlencode
 
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
+from django.http import HttpResponseBadRequest
 from django.shortcuts import (
     get_object_or_404,
     redirect,
@@ -9,15 +10,14 @@ from django.shortcuts import (
 )
 from django.urls import reverse
 from django.views.decorators.http import require_POST
-from django.http import HttpResponseBadRequest
 
 from news.models import NewsArticle
 
 from .models import AdaptationEvent
 from .services import (
     get_category_weights,
-    save_feedback,
     reset_adaptation,
+    save_feedback,
 )
 
 

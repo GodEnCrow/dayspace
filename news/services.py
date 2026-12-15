@@ -1,9 +1,8 @@
-from datetime import datetime, timezone as dt_timezone
+from datetime import UTC, datetime
 from urllib.parse import urlparse
 
 import feedparser
 import requests
-
 from django.utils import timezone
 from django.utils.html import strip_tags
 
@@ -59,14 +58,14 @@ def fetch_source(source, limit=30):
             published_at = (
                 datetime(
                     *published[:6],
-                    tzinfo=dt_timezone.utc,
+                    tzinfo=UTC,
                 )
                 if published else None
             )
 
             valid_count += 1
 
-            article, created = NewsArticle.objects.get_or_create(
+            _, created = NewsArticle.objects.get_or_create(
                 url=url,
                 defaults={
                     "source": source,

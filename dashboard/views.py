@@ -6,13 +6,11 @@ from django.db.models import Count, Max
 from django.shortcuts import render
 from django.utils import timezone
 
+from entertainment.services import get_daily_entertainment
 from habits.models import Habit, HabitCompletion
-
 from news.models import Category, NewsSource
-
 from recommendations.services import get_recommended_news
 
-from entertainment.services import get_daily_entertainment
 
 @login_required
 def dashboard_view(request):

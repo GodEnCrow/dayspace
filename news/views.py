@@ -9,7 +9,6 @@ from django.views.decorators.http import require_POST
 
 from .services import refresh_news_sources
 
-
 logger = logging.getLogger(__name__)
 
 REFRESH_LOCK_KEY = "news_refresh_lock"

@@ -1,11 +1,10 @@
 from django.urls import path
 
 from .views import (
-    feedback_view,
     adaptation_view,
+    feedback_view,
     reset_view,
 )
-
 
 urlpatterns = [
     path(

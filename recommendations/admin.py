@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import NewsFeedback, AdaptationEvent
+from .models import AdaptationEvent, NewsFeedback
 
 
 @admin.register(NewsFeedback)

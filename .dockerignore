@@ -27,7 +27,7 @@ __pycache__/
 htmlcov/
 
 screenshots/
-docs/ai_history/
+docs/ai-history/
 
 .DS_Store
 Thumbs.db

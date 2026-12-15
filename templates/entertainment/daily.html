@@ -1,0 +1,201 @@
+<section id="entertainment"
+         class="entertainment-section">
+
+    <div class="section-heading">
+        <h2>Вдохновение и развлечения</h2>
+
+        <span class="muted">
+            {{ selected_date|date:"d E Y" }}
+        </span>
+    </div>
+
+    <p class="muted">
+        Развлекательный контент.
+        Не является предсказанием или руководством
+        к принятию решений.
+    </p>
+
+    <section class="affirmation-tile">
+
+        <span class="eyebrow">
+            Установка дня
+        </span>
+
+        <blockquote>
+            {{ entertainment.affirmation }}
+        </blockquote>
+
+    </section>
+
+    <div class="entertainment-grid">
+
+        <!-- Гороскоп -->
+
+        <section class="tile horoscope-tile">
+
+            <h2>Гороскоп</h2>
+
+            {% if entertainment.horoscope %}
+
+                <span class="category-tag">
+                    {{ entertainment.zodiac_sign }}
+                </span>
+
+                <p>
+                    {{ entertainment.horoscope }}
+                </p>
+
+            {% else %}
+
+                <p>
+                    Укажите дату рождения,
+                    чтобы получить гороскоп.
+                </p>
+
+                <a href="{% url 'profile' %}">
+                    Заполнить профиль
+                </a>
+
+            {% endif %}
+
+        </section>
+
+
+        <!-- Карта Таро -->
+
+        <section class="tile tarot-tile">
+
+            <h2>Карта Таро</h2>
+
+            {% if entertainment.tarot_card %}
+
+                <div class="tarot-visual revealed"
+                     aria-hidden="true">
+                    ✧
+                </div>
+
+                <h3>{{ entertainment.tarot_card }}</h3>
+
+                <p>
+                    {{ entertainment.tarot_description }}
+                </p>
+
+                <p class="muted">
+                    Карта на выбранный день уже получена.
+                </p>
+
+            {% else %}
+
+                <div class="tarot-visual"
+                     aria-hidden="true">
+                    ✦
+                </div>
+
+                <p>Вытяните свою карту дня.</p>
+
+                <form method="post"
+                      action="{% url 'entertainment-action' %}">
+
+                    {% csrf_token %}
+
+                    <input type="hidden"
+                           name="date"
+                           value="{{ selected_date|date:'Y-m-d' }}">
+
+                    <input type="hidden"
+                           name="category"
+                           value="{{ selected_category }}">
+
+                    <button type="submit"
+                            name="action"
+                            value="tarot">
+                        Вытянуть карту
+                    </button>
+
+                </form>
+
+            {% endif %}
+
+        </section>
+
+
+        <!-- Виртуальный кубик -->
+
+        <section class="tile dice-tile">
+
+            <h2>Виртуальный кубик</h2>
+
+            {% if entertainment.dice_result %}
+
+                <div class="dice-face"
+                     aria-hidden="true">
+
+                    {% if entertainment.dice_result == 1 %}
+                        ⚀
+                    {% elif entertainment.dice_result == 2 %}
+                        ⚁
+                    {% elif entertainment.dice_result == 3 %}
+                        ⚂
+                    {% elif entertainment.dice_result == 4 %}
+                        ⚃
+                    {% elif entertainment.dice_result == 5 %}
+                        ⚄
+                    {% elif entertainment.dice_result == 6 %}
+                        ⚅
+                    {% endif %}
+
+                </div>
+
+                <h3>
+                    Выпало: {{ entertainment.dice_result }}
+                </h3>
+
+                <p class="muted">
+                    Результат на выбранный день сохранён.
+                </p>
+
+            {% else %}
+
+                <div class="dice-face"
+                     aria-hidden="true">
+                    ?
+                </div>
+
+                <p>
+                    Случайное число от 1 до 6.
+                </p>
+
+                <form method="post"
+                      action="{% url 'entertainment-action' %}">
+
+                    {% csrf_token %}
+
+                    <input type="hidden"
+                           name="date"
+                           value="{{ selected_date|date:'Y-m-d' }}">
+
+                    <input type="hidden"
+                           name="category"
+                           value="{{ selected_category }}">
+
+                    <button type="submit"
+                            name="action"
+                            value="dice">
+                        Бросить кубик
+                    </button>
+
+                </form>
+
+            {% endif %}
+
+        </section>
+
+    </div>
+
+    <p class="muted">
+        Карту и кубик можно получить один раз
+        для каждой выбранной даты.
+        Результаты сохраняются в вашем аккаунте.
+    </p>
+
+</section>

@@ -508,3 +508,142 @@ progress {
     }
 
 }
+
+/* Развлекательный модуль */
+
+.entertainment-section {
+    margin: 28px 0;
+}
+
+.affirmation-tile {
+    background: linear-gradient(
+        135deg,
+        #e3ebe4,
+        #f0f4ed
+    );
+    padding: 28px;
+    border: 1px solid #dce6de;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.eyebrow {
+    color: #557e6c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.affirmation-tile blockquote {
+    margin: 12px 0 0;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.entertainment-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        3, minmax(0, 1fr)
+    );
+    gap: 20px;
+}
+
+.entertainment-grid .tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.entertainment-grid .tile h2 {
+    font-size: 21px;
+}
+
+.entertainment-grid .tile form {
+    margin-top: auto;
+}
+
+.tarot-visual {
+    width: 100px;
+    height: 150px;
+    background: #263f38;
+    border: 6px double #c9b889;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e6d5a7;
+    font-size: 56px;
+    margin: 15px auto;
+    box-shadow: 0 5px 14px #263f3820;
+}
+
+.tarot-visual.revealed {
+    background: #e3ebe4;
+    color: #385f4f;
+    animation: reveal-card 0.5s ease-out;
+}
+
+.dice-face {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #bacbc0;
+    border-radius: 18px;
+    background: #edf3ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #385f4f;
+    font-size: 78px;
+    line-height: 1;
+    margin: 25px auto;
+    font-family: "Segoe UI Symbol", sans-serif;
+}
+
+@keyframes reveal-card {
+    from {
+        transform: rotateY(90deg);
+        opacity: 0;
+    }
+
+    to {
+        transform: rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+/* Корректировка новостных карточек */
+
+.news-card .category-tag {
+    align-self: flex-start;
+}
+
+@media (max-width: 900px) {
+    .entertainment-grid {
+        grid-template-columns: repeat(
+            2, minmax(0, 1fr)
+        );
+    }
+}
+
+@media (max-width: 600px) {
+    .entertainment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .affirmation-tile {
+        padding: 20px;
+    }
+
+    .affirmation-tile blockquote {
+        font-size: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tarot-visual.revealed {
+        animation: none;
+    }
+}

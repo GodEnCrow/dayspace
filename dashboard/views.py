@@ -12,6 +12,8 @@ from news.models import Category, NewsSource
 
 from recommendations.services import get_recommended_news
 
+from entertainment.services import get_daily_entertainment
+
 @login_required
 def dashboard_view(request):
     today = timezone.localdate()
@@ -141,6 +143,10 @@ def dashboard_view(request):
             is_active=True,
             last_success__isnull=False,
         ).exists(),
+        "entertainment": get_daily_entertainment(
+            request.user,
+            selected_date,
+        ),
     }
 
     return render(

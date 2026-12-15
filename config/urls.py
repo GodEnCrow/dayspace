@@ -12,5 +12,10 @@ urlpatterns = [
         include("recommendations.urls"),
     ),
 
+    path(
+        "entertainment/",
+        include("entertainment.urls"),
+    ),
+
     path("", include("dashboard.urls")),
 ]

@@ -1,0 +1,168 @@
+{% extends "base.html" %}
+
+{% block title %}Мои рекомендации | DaySpace{% endblock %}
+
+{% block content %}
+
+<a href="{% url 'dashboard' %}#news">
+    ← Вернуться к новостям
+</a>
+
+<h2>Мои рекомендации</h2>
+
+<section class="tile">
+
+    <h2>Как работает подборка</h2>
+
+    <p>
+        Категория, выбранная в профиле,
+        получает 5 базовых баллов.
+    </p>
+
+    <p>
+        Каждая положительная оценка добавляет 2 балла,
+        отрицательная — вычитает 2 балла.
+        Адаптивный вес ограничен диапазоном от −10 до +10.
+    </p>
+
+    <p>
+        При равных итоговых весах более свежие
+        публикации показываются первыми.
+    </p>
+
+    <a href="{% url 'profile' %}">
+        Изменить интересы
+    </a>
+
+</section>
+
+<section class="tile adaptation-section">
+
+    <h2>Веса категорий</h2>
+
+    <div class="table-scroll">
+
+        <table class="weights-table">
+
+            <thead>
+                <tr>
+                    <th>Категория</th>
+                    <th>Базовый вес</th>
+                    <th>Адаптация</th>
+                    <th>Итоговый вес</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for item in weights %}
+
+                    <tr>
+
+                        <td>{{ item.category.name }}</td>
+
+                        <td>{{ item.base }}</td>
+
+                        <td class="
+                            {% if item.adaptive > 0 %}positive-weight
+                            {% elif item.adaptive < 0 %}negative-weight
+                            {% endif %}">
+
+                            {% if item.adaptive > 0 %}+{% endif %}{{ item.adaptive }}
+
+                        </td>
+
+                        <td>
+                            <strong>{{ item.total }}</strong>
+                        </td>
+
+                    </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <form method="post"
+          action="{% url 'adaptation-reset' %}"
+          onsubmit="return confirm('Сбросить оценки и историю адаптации?');">
+
+        {% csrf_token %}
+
+        <button type="submit" class="reset-button">
+            Сбросить адаптацию
+        </button>
+
+    </form>
+
+    <p class="muted">
+        Сброс удаляет оценки и историю изменений.
+        Выбранные в профиле интересы сохраняются.
+    </p>
+
+</section>
+
+<section class="tile adaptation-section">
+
+    <h2>История адаптации</h2>
+
+    <p class="muted">
+        Последние 30 изменений ваших оценок.
+    </p>
+
+    {% for event in events %}
+
+        <div class="adaptation-event">
+
+            <span class="category-tag">
+                {{ event.article.category.name }}
+            </span>
+
+            <h3>{{ event.article.title }}</h3>
+
+            <p>
+
+                {% if event.new_reaction == 1 %}
+                    Действие: Интересно
+
+                {% elif event.new_reaction == -1 %}
+                    Действие: Не интересно
+
+                {% else %}
+                    Действие: Отмена оценки
+                {% endif %}
+
+            </p>
+
+            <p>
+                Адаптивный вес категории:
+
+                <strong>
+                    {{ event.old_weight }}
+                    →
+                    {{ event.new_weight }}
+                </strong>
+            </p>
+
+            <small class="muted">
+                {{ event.created_at|date:"d.m.Y H:i:s" }}
+            </small>
+
+        </div>
+
+    {% empty %}
+
+        <p>
+            История пока пуста.
+            Оцените несколько новостей,
+            чтобы система адаптировалась.
+        </p>
+
+    {% endfor %}
+
+</section>
+
+{% endblock %}

@@ -1,20 +1,42 @@
-<section class="tile news-section">
+<section class="tile news-section" id="news">
 
     <div class="section-heading">
 
         <h2>Новости для вас</h2>
 
-        <a href="{% url 'profile' %}">
-            Настроить интересы
+        <a href="{% url 'adaptation' %}">
+            Мои рекомендации
         </a>
 
     </div>
 
     <p class="muted">
-        Подборка формируется на основе ваших интересов.
+        Подборка учитывает ваши интересы
+        и оценки публикаций.
     </p>
 
+    <div class="news-filters">
+
+        <a href="?date={{ selected_date|date:'Y-m-d' }}#news"
+           class="filter-chip
+           {% if not selected_category %}active{% endif %}">
+            Все
+        </a>
+
+        {% for category in categories %}
+
+            <a href="?date={{ selected_date|date:'Y-m-d' }}&amp;category={{ category.slug }}#news"
+               class="filter-chip
+               {% if selected_category == category.slug %}active{% endif %}">
+                {{ category.name }}
+            </a>
+
+        {% endfor %}
+
+    </div>
+
     {% if unavailable_sources %}
+
         <div class="news-warning" role="status">
             Некоторые источники временно недоступны.
 
@@ -27,6 +49,7 @@
 
             Ранее загруженные новости остаются доступны.
         </div>
+
     {% endif %}
 
     <div class="news-grid">
@@ -43,13 +66,12 @@
                     <a href="{{ article.url }}"
                        target="_blank"
                        rel="noopener noreferrer">
-
                         {{ article.title }}
-
                     </a>
                 </h3>
 
                 <p class="news-meta">
+
                     {{ article.source.name }}
 
                     {% if article.published_at %}
@@ -57,21 +79,87 @@
                     {% else %}
                         · Дата публикации неизвестна
                     {% endif %}
+
                 </p>
 
-                <p class="recommendation-reason">
+                <div class="recommendation-reason">
 
-                    {% if article.score > 0 %}
-                        Совпадает с вашими интересами.
-                    {% else %}
-                        Подборка по свежести публикаций.
+                    {% if article.base_score > 0 %}
+                        <p>Совпадает с вашими интересами.</p>
                     {% endif %}
 
-                </p>
+                    {% if article.adaptive_score > 0 %}
+                        <p>Приоритет повышен вашими оценками.</p>
+                    {% elif article.adaptive_score < 0 %}
+                        <p>Приоритет снижен вашими оценками.</p>
+                    {% endif %}
 
-                <small>
-                    Приоритет: {{ article.score }}
-                </small>
+                    {% if not article.base_score and not article.adaptive_score %}
+                        <p>Подборка по свежести публикаций.</p>
+                    {% endif %}
+
+                </div>
+
+                <div class="score-info">
+
+                    <span>
+                        Интересы: {{ article.base_score }}
+                    </span>
+
+                    <span>
+                        Адаптация: {{ article.adaptive_score }}
+                    </span>
+
+                    <strong>
+                        Приоритет: {{ article.score }}
+                    </strong>
+
+                </div>
+
+                <form method="post"
+                      action="{% url 'news-feedback' article.id %}"
+                      class="feedback-actions">
+
+                    {% csrf_token %}
+
+                    <input type="hidden"
+                           name="date"
+                           value="{{ selected_date|date:'Y-m-d' }}">
+
+                    <input type="hidden"
+                           name="category"
+                           value="{{ selected_category }}">
+
+                    <button type="submit"
+                            name="reaction"
+                            value="1"
+                            aria-pressed="{% if article.reaction == 1 %}true{% else %}false{% endif %}"
+                            class="feedback-button
+                            {% if article.reaction == 1 %}liked{% endif %}">
+                        Интересно
+                    </button>
+
+                    <button type="submit"
+                            name="reaction"
+                            value="-1"
+                            aria-pressed="{% if article.reaction == -1 %}true{% else %}false{% endif %}"
+                            class="feedback-button
+                            {% if article.reaction == -1 %}disliked{% endif %}">
+                        Не интересно
+                    </button>
+
+                    {% if article.reaction %}
+
+                        <button type="submit"
+                                name="reaction"
+                                value="0"
+                                class="feedback-button">
+                            Отменить
+                        </button>
+
+                    {% endif %}
+
+                </form>
 
             </article>
 

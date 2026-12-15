@@ -8,7 +8,8 @@ from django.utils import timezone
 
 from habits.models import Habit, HabitCompletion
 
-from news.models import NewsSource
+from news.models import Category, NewsSource
+
 from recommendations.services import get_recommended_news
 
 @login_required
@@ -107,6 +108,12 @@ def dashboard_view(request):
             for day in week
         ])
 
+    selected_category = request.GET.get(
+        "category",
+        "",
+    )
+
+
     context = {
         "today": today,
         "selected_date": selected_date,
@@ -121,7 +128,12 @@ def dashboard_view(request):
         "completed_count": completed_count,
         "progress": progress,
         "completions": completions,
-        "articles": get_recommended_news(request.user),
+                "articles": get_recommended_news(
+            request.user,
+            category_slug=selected_category,
+        ),
+        "categories": Category.objects.all(),
+        "selected_category": selected_category,
         "unavailable_sources": NewsSource.objects.filter(
             is_active=True,
         ).exclude(last_error=""),

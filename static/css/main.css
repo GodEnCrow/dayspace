@@ -339,3 +339,172 @@ progress {
         grid-template-columns: 1fr;
     }
 }
+
+/* Фильтры новостей */
+
+.news-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.filter-chip {
+    padding: 8px 14px;
+    background: #edf1ee;
+    color: #385f4f;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.filter-chip:hover {
+    background: #dce6de;
+}
+
+.filter-chip.active {
+    background: #385f4f;
+    color: white;
+}
+
+
+/* Оценки публикаций */
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.score-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    padding: 12px 0;
+    font-size: 13px;
+    color: #66766e;
+}
+
+.score-info strong {
+    color: #263f38;
+}
+
+.feedback-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #e1e7e3;
+}
+
+.feedback-button {
+    background: #edf1ee;
+    color: #385f4f;
+    font-size: 13px;
+}
+
+.feedback-button:hover {
+    background: #dce6de;
+}
+
+.feedback-button.liked {
+    background: #d5e8db;
+    color: #245c39;
+    box-shadow: inset 0 0 0 1px #7ea68b;
+}
+
+.feedback-button.disliked {
+    background: #f4dede;
+    color: #a13f3f;
+    box-shadow: inset 0 0 0 1px #cc9292;
+}
+
+
+/* Страница рекомендаций */
+
+.adaptation-section {
+    margin-top: 20px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.weights-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.weights-table th,
+.weights-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e1e7e3;
+    text-align: center;
+}
+
+.weights-table th {
+    background: #f3f6f3;
+    white-space: nowrap;
+}
+
+.weights-table th:first-child,
+.weights-table td:first-child {
+    text-align: left;
+}
+
+.positive-weight {
+    color: #348051;
+    font-weight: 600;
+}
+
+.negative-weight {
+    color: #b34747;
+    font-weight: 600;
+}
+
+.reset-button {
+    background: #ffffff;
+    color: #b34747;
+    border: 1px solid #d7a3a3;
+}
+
+.reset-button:hover {
+    background: #f4dede;
+}
+
+.adaptation-event {
+    padding: 18px 0;
+    border-bottom: 1px solid #e1e7e3;
+}
+
+.adaptation-event:last-child {
+    border-bottom: none;
+}
+
+.adaptation-event h3 {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.adaptation-event p {
+    margin: 8px 0;
+}
+
+@media (max-width: 760px) {
+
+    .weights-table {
+        font-size: 13px;
+    }
+
+    .weights-table th,
+    .weights-table td {
+        padding: 10px 8px;
+    }
+
+    .feedback-actions button {
+        flex: 1;
+    }
+
+}
